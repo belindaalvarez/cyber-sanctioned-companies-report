@@ -1,0 +1,137 @@
+company_id,type,group
+C-001,State-linked,ANO PO KSI
+C-002,State-linked,Special Technology Center
+C-003,State-linked,ZORSecurity
+C-004,Influence operation,Internet Research Agency
+C-005,Influence operation,Internet Research Agency
+C-006,State-linked,ITSec Team
+C-007,Influence operation,Internet Research Agency
+C-008,State-linked,Mabna Institute
+C-009,State-linked,"Digital Security group (ERPScan, Embedi)"
+C-010,State-linked,Divetechnoservices evasion network
+C-013,State-linked,Kvant
+C-014,Procurement intermediary,Divetechnoservices evasion network
+C-015,Procurement intermediary,Divetechnoservices evasion network
+C-016,State-linked,Chosun Expo
+C-017,Influence operation,Internet Research Agency
+C-018,Influence operation,Internet Research Agency
+C-019,Influence operation,Internet Research Agency
+C-020,State-linked,Emennet Pasargad
+C-021,Financier’s network,P-006 front companies (aircraft and yacht)
+C-022,Financier’s network,P-006 front companies (aircraft and yacht)
+C-023,Financier’s network,P-006 front companies (aircraft and yacht)
+C-024,Cybercrime,Evil Corp
+C-026,Cybercrime,Evil Corp
+C-027,Cybercrime,Evil Corp
+C-028,Cybercrime,Evil Corp
+C-029,Cybercrime,Evil Corp
+C-030,Cybercrime,Evil Corp
+C-031,Financier’s network,"P-006 sanctions-evasion network (Sudan, Hong Kong, Thailand)"
+C-032,Financier’s network,"P-006 sanctions-evasion network (Sudan, Hong Kong, Thailand)"
+C-033,Financier’s network,"P-006 sanctions-evasion network (Sudan, Hong Kong, Thailand)"
+C-034,Financier’s network,"P-006 sanctions-evasion network (Sudan, Hong Kong, Thailand)"
+C-035,Financier’s network,"P-006 sanctions-evasion network (Sudan, Hong Kong, Thailand)"
+C-036,State-linked,Huaying Haitai
+C-037,Procurement intermediary,Optima Freight companies
+C-038,Procurement intermediary,Optima Freight companies
+C-039,Financier’s network,P-006 CAR network
+C-040,Financier’s network,P-006 CAR network
+C-041,State-linked,Okeanos
+C-042,Procurement intermediary,Optima Freight companies
+C-043,Procurement intermediary,Optima Freight companies
+C-044,State-linked,TsNIIKhM
+C-045,State-linked,technology-sector companies supporting the Russian intelligence services
+C-046,State-linked,technology-sector companies supporting the Russian intelligence services
+C-047,Influence operation,InfoRos
+C-048,Influence operation,InfoRos
+C-049,Influence operation,Internet Research Agency
+C-050,Influence operation,Internet Research Agency
+C-051,Influence operation,Newsfront
+C-052,State-linked,technology-sector companies supporting the Russian intelligence services
+C-053,Financier’s network,"P-006 sanctions-evasion network (Sudan, Hong Kong, Thailand)"
+C-054,Financier’s network,"P-006 sanctions-evasion network (Sudan, Hong Kong, Thailand)"
+C-055,Influence operation,Foundation for National Values Protection
+C-056,Financier’s network,"P-006 sanctions-evasion network (Sudan, Hong Kong, Thailand)"
+C-057,"Exchange, payment",SUEX
+C-059,"Exchange, payment",Chatex network
+C-060,"Exchange, payment",Chatex network
+C-061,"Exchange, payment",Chatex network
+C-062,Influence operation,United World International
+C-063,Procurement intermediary,Optima Freight companies
+C-064,"Exchange, payment",Garantex
+C-066,State-linked,Najee Technology and Afkar System
+C-067,State-linked,Najee Technology and Afkar System
+C-068,Tied to scam compounds,Cambodian scam-compound network (Bavet and Sihanoukville)
+C-069,Tied to scam compounds,Cambodian scam-compound network (Bavet and Sihanoukville)
+C-070,Tied to scam compounds,Cambodian scam-compound network (Bavet and Sihanoukville)
+C-071,"Spyware, exploits",Intellexa Consortium
+C-072,"Spyware, exploits",Intellexa Consortium
+C-073,"Spyware, exploits",Intellexa Consortium
+C-074,"Spyware, exploits",Intellexa Consortium
+C-075,"Spyware, exploits",Intellexa Consortium
+C-076,State-linked,Wuhan Xiaoruizhi
+C-077,Cybercrime,911 S5 network
+C-078,Cybercrime,911 S5 network
+C-079,Cybercrime,911 S5 network
+C-080,"Spyware, exploits",Intellexa Consortium
+C-081,"Exchange, payment",Cryptex
+C-082,Cybercrime,Evil Corp
+C-083,Cybercrime,Evil Corp
+C-084,State-linked,Sichuan Silence
+C-085,Influence operation,Center for Geopolitical Expertise
+C-086,State-linked,Integrity Technology Group
+C-087,State-linked,Sichuan Juxinhe
+C-088,"Hosting, network",Zservers
+C-089,"Hosting, network",Zservers
+C-090,State-linked,Shanghai Heiying
+C-091,"Exchange, payment",Garantex
+C-092,"Hosting, network",Funnull
+C-093,"Hosting, network",Aeza Group
+C-094,"Hosting, network",Aeza Group
+C-095,"Hosting, network",Aeza Group
+C-096,"Hosting, network",Aeza Group
+C-097,"Exchange, payment",Garantex
+C-098,"Exchange, payment",Garantex
+C-100,"Exchange, payment",Garantex
+C-102,"Exchange, payment",Garantex
+C-103,Tied to scam compounds,Cambodian scam-compound network (Bavet and Sihanoukville)
+C-104,Tied to scam compounds,Cambodian scam-compound network (Bavet and Sihanoukville)
+C-105,Tied to scam compounds,Cambodian scam-compound network (Bavet and Sihanoukville)
+C-106,Tied to scam compounds,Democratic Karen Benevolent Army scam-compound network
+C-107,Tied to scam compounds,Democratic Karen Benevolent Army scam-compound network
+C-108,"Hosting, network",Media Land
+C-109,"Hosting, network",Aeza Group
+C-110,"Hosting, network",Aeza Group
+C-111,"Hosting, network",Media Land
+C-112,"Hosting, network",Media Land
+C-113,"Hosting, network",Media Land
+C-114,"Hosting, network",Aeza Group
+C-115,State-linked,Anxun
+C-116,"Spyware, exploits",Operation Zero network
+C-117,"Spyware, exploits",Operation Zero network
+C-118,"Spyware, exploits",Operation Zero network
+C-119,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-120,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-121,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-122,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-123,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-124,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-125,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-126,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-127,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-128,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-129,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-130,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-131,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-132,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-133,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-134,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-135,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-136,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-137,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-138,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-139,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-140,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-141,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-142,Tied to scam compounds,Cambodian scam-compound network (Crown Resorts and associates)
+C-143,State-linked,Impuls

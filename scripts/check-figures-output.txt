@@ -1,0 +1,1055 @@
+
+=== 1. The census and its sheets (section 1.3; section 2.1; Annex C.4; Annex D.1; Annex D.7; dataset README)
+    1. Companies (companies sheet, rows): 136
+       report: “designated 136 companies under their cyber-sanctions programmes” | “The census holds 136 companies” | “The 136 companies designated under US, UK, EU and Australian cyber-sanctions programmes”
+    2. Records of government actions (events sheet, rows): 159
+       report: “The census holds 136 companies and 159 events”
+    3. Individuals (persons sheet, rows): 221
+       report: “221 individuals identified by person code only”
+    4. Links (links sheet, rows): 76
+       report: “and 76 links between the companies” | “links sheet has 76 links that tie companies of the census”
+    5. Entries outside the census (outside sheet, rows): 19
+       report: “Nineteen US cyber-programme entity entries meet none of the three tests” | “Nineteen US cyber-programme entity entries meet none of these tests and are not counted”
+    6. Frame sheet, rows: 78
+       report: “The dataset’s frame sheet lists these 78 US actions, one per row” | “The census therefore also starts from 78 US actions”
+    7. Companies removed by OFAC from the SDN List (companies sheet, column date_delisted): 7
+       report: “records seven companies that OFAC has since removed from the SDN List (section 2.1)”
+    8. Dated list versions (sources sheet, column source_id): S-01, S-02, S-03, S-04, S-05, S-06, S-07, S-08
+       report: “S-01 to S-08”
+    9. Ids shared by the companies and outside sheets: none
+   10. Outside sheet, column entity_id: the seven C- numbers and X-01 to X-12: C-011, C-012, C-025, C-058, C-065, C-099, C-101, X-01, X-02, X-03, X-04, X-05, X-06, X-07, X-08, X-09, X-10, X-11, X-12
+       report: “(C-011, C-012, C-025, C-058, C-065, C-099, C-101). The other twelve are numbered X-01 to X-12” | “Seven have C- numbers that the companies sheet leaves unused (C-011, C-012, C-025, C-058, C-065, C-099, C-101)”
+   11. X-01 to X-12 numbered in order of first designation, then by name (outside sheet, columns date_first_designated and name_as_listed): X-01, X-02, X-03, X-04, X-05, X-06, X-07, X-08, X-09, X-10, X-11, X-12
+       report: “The other twelve are numbered X-01 to X-12 in order of first designation, then by name”
+   12. Outside entities named in events-sheet summaries (column summary): 14
+       report: “Fourteen of the nineteen were designated in actions concerning groups of the census”
+   13. Outside entities named in no events-sheet summary: X-08, X-09, X-10, X-11, X-12
+       report: “Blender[.]io, Tornado Cash, Genesis Market, Sinbad and First VPN Service, were designated in”
+   14. Frame rows that add the five (column notes), all with coverage "no company designated": yes
+   15. E-017 summary: outside entities named: X-01
+   16. E-035 summary: outside entities named: X-02, X-03, X-04, X-05, X-06, X-07
+   17. Events whose summary names SouthFront (X-06): E-035, E-062, E-064, E-111
+   18. E-062 is the first events row of its action (columns date and government): E-062
+   19. E-064 is the first events row of its action (columns date and government): E-064
+   20. E-111 is the first events row of its action (columns date and government): E-111
+   21. Identifier file, rows: 387
+       report: “The dataset is published with a file of 387 identifiers”
+   22. Identifier file, kinds of identifier (column identifier_type): 10
+       report: “the type of identifier (one of ten”
+   23. Identifier file: rows holding an e-mail address or a telephone number (columns identifier_type and value): none
+       report: “The file holds no telephone numbers, e-mail addresses”
+   24. Identifier file: rows with more than one source (column source_url): none
+   25. Identifier file: X- entries of the outside sheet with a row (column company_or_link_id): X-01, X-04, X-05, X-06, X-07, X-08, X-09, X-10, X-11, X-12
+   26. Identifier file: every id named is a company, an outside-sheet entry or a link (column company_or_link_id): yes
+   27. README: rows of the sheets as its table gives them: yes, yes, yes, yes, yes, yes, yes, yes
+   28. README: identifiers listed: yes
+   29. Individuals counted on the events sheet without a code (readme sheet, "individuals"; each within the event’s people_named_count less the P- codes its summary names): 12
+       report: “Twelve further individuals are counted on the events sheet without a code”
+       by event: E-002 2, E-043 2, E-086 3, E-131 3, E-157 1, E-159 1
+
+=== 2. The US cyber-programme list: lists sheet, row 1 (section 2.1; Table D.3, Assumption 1)
+   30. Lists sheet, rows 1 to 4, column companies_total: entity entries on the four cyber lists: 145, 14, 11, 3
+       report: “122 of the US programme’s 145 entity entries, 11 of the UK regime’s 14, eight of the EU regime’s 11 and all three of Australia’s” | “OFAC’s search by programme (145 entries)” | “give the same counts of entity entries as those readings, 14 and 3” | “(11 entity entries)”
+   31. Companies of the census among the US entries: programmes holds US-CYB, date_delisted empty (companies sheet): 122
+       report: “122 of them among its cyber programme’s 145 entity entries” | “The census counts as companies 122 of the US programme’s 145 entity entries”
+   32. Lists sheet, row 1, column notes: 122 included, 23 excluded: yes
+   33. Outside-sheet entries still on the US list: programmes holds US-CYB, date_delisted empty (outside sheet): 18
+   34. Outside-sheet entry removed from the US list (column date_delisted): X-09, 21/03/2025
+       report: “OFAC had deleted the nineteenth, Tornado Cash’s, on 21/03/2025”
+   35. Other entity entries named in the frame sheet’s notes (F-02, F-24, F-31, F-71): 5
+       two state organs (F-02), a sole proprietorship (F-24), the Iranian Ministry of Intelligence and Security (F-31) and an armed group (F-71)
+   36. Entity entries on the US list: 122 companies, 18 outside-sheet entries and five others: 145
+       report: “of the US programme’s 145 entity entries” | “The US programme’s other 23 entity entries are three state bodies, an armed group, a sole proprietorship and 18 of the nineteen entries of the outside sheet”
+   37. Companies designated by the US (companies sheet, column designating_governments): 132
+       report: “The US has designated 132 of the 136 companies”
+   38. Of the 132, not among the 122: 10
+       report: “Of the other ten, OFAC removed seven from the SDN List”
+   39. Of the ten, removed by OFAC (column date_delisted), by date: 13/12/2019 3; 13/03/2026 4
+       report: “three on 13/12/2019 (E-025) and four on 13/03/2026 (E-144)”
+   40. Removal events of those dates (events sheet, event_type delisting): E-025, 13/12/2019, E-144, 13/03/2026
+   41. E-025 and E-144 summaries name the seven: C-028, C-029, C-030, C-037, C-038, C-043, C-063
+   42. Of the ten, designated by the US under other programmes only (programmes without US-CYB): C-016, C-020, C-044
+       report: “It designated the remaining three, Chosun Expo, Emennet Pasargad and TsNIIKhM, only under other programmes” | “(C-016, C-020, C-044; companies sheet”
+   43. The three designated by the US under other programmes only are of the state-linked type (Annex A): state, state, state
+       report: “It designated the remaining three, Chosun Expo, Emennet Pasargad and TsNIIKhM, only under other programmes”
+       US programmes of the three: C-016 US-NK; C-020 US-IRAN, US-FORINT; C-044 US-CAATSA
+   44. Lists sheet, row 2: companies included (programmes holding GB-CYB, less C-062, removed on 05/07/2022): 11
+       report: “11 of the UK regime’s 14”
+   45. Lists sheet, row 2, column notes: yes
+   46. Lists sheet, row 3: companies included (programmes holding EU-CYB): 8
+       report: “eight of the EU regime’s 11”
+   47. Lists sheet, row 4: companies included (programmes holding AU-CYB): 3
+       report: “all three of Australia’s (lists sheet, rows 1 to 4)”
+   48. Lists sheet, row 4, column notes: yes
+   49. The census’s companies outside the US programme’s entries: removed by OFAC, US designation under other programmes only, not designated by the US; and their total: 7, 3, 4, 14
+       report: “The other 14 of the census’s 136 companies are not among those 145 entries (Annex D.1)” | “Seven of them OFAC removed from the SDN List. Three are designated by the US under other programmes only, and the US has not designated the other four”
+   50. Lists sheet, row 3, column notes: yes
+
+=== 3. The nineteen entries outside the census, and what changes if they are counted (section 2.1; Annex D.1)
+   51. Groups of the census whose label carries the name of an outside-sheet entity: Chatex network, Digital Security group (ERPScan, Embedi), Evil Corp
+   52. Companies of the Evil Corp group: 8
+       report: “whose group holds eight companies of the census”
+   53. "Hydra Market" among the groups of the census: no
+   54. Hydra Market (C-065): offerings named in its row (outside sheet, column summary): yes
+       report: “whose offerings included ransomware-as-a-service”
+   55. With the seven C- entries: state-linked companies; of them, tie stated by no second government’s designation or joint advisory: 27, 19
+       report: “state-linked contractors and institutes would hold 27 companies instead of 25. For 19 of the 27”
+   56. C-011 and C-012 designated by the US alone (outside sheet, column designating_governments): US, US
+   57. With the seven C- entries: supplier types by group, by period (Table 4.1 rule): 0 of 19, 4 of 13, 11 of 21
+       report: “The 13 groups of 2021–2023 would then stay 13, supplier types would remain in four of them” | “no count by group in Table 4.1 would change”
+   58. With all nineteen: years 2021 to 2026 with a US cyber designation of a supplier-type entity: 2021, 2022, 2023, 2024, 2025, 2026
+       report: “would then have designated a supplier in every year from 2021 to 2026”
+   59. Hosting, exchange and payment types, calendar years 2022–2025: census alone; with the entries of Table D.5: 2, 4
+       report: “would become four of the four years 2022–2025 instead of two, 2024 and 2025 (section 11.1)”
+       years of first designation of the outside entries typed as exchanges, payment services or network infrastructure: 2021, 2022, 2023, 2025, 2026
+   60. Frame rows of Blender[.]io, Tornado Cash, Sinbad and First VPN Service (frame sheet, column date): F-28 06/05/2022; F-29 08/08/2022; F-41 29/11/2023; F-77 13/07/2026
+       report: “F-28, 06/05/2022” | “F-29, 08/08/2022” | “F-41, 29/11/2023” | “F-77, 13/07/2026”
+   61. Mixers of Table D.5 and their years (outside sheet, date_first_designated): X-08, 2022, X-09, 2022, X-11, 2023
+       report: “The mixers were designated under the US cyber programme in 2022 and 2023”
+   62. First VPN Service (X-12): first designated (outside sheet): 13/07/2026
+       report: “On 13/07/2026 the US also designated First VPN Service”
+   63. Evil Corp (C-025) and Hydra Market (C-065): the rows cite Treasury’s releases sm845 and jy0701 (outside sheet, columns summary, official_notice_link and other_sources): yes, yes
+       report: “press-releases/sm845” | “press-releases/jy0701”
+
+=== 4. Types and groups (section 2.7; Part 1; Annex A, Table A.1; Annex D.2)
+   64. Groups of the census: 47
+       report: “The census has 47 groups, 26 of them a single company of the census.”
+   65. Groups holding one company of the census (Table A.1, column Group): 26
+       report: “The census has 47 groups, 26 of them a single company of the census.”
+   66. Groups whose name is the label, or a part of the label, of an event (events sheet, column group): yes
+   67. Companies whose group is among the groups of an event naming them (events sheet, columns summary, companies_named and group): none
+   68. Events whose label covers several groups: E-004, E-012, E-031, E-035, E-133
+       report: “(E-004, E-012, E-031, E-035 and E-133)” | “one of the five events that cover several groups” | “except five actions, each recorded in a single event that covers all its groups”
+   69. Table A.1: rows, one per company: 136, yes
+       report: “Table A.1. Type and group of the 136 companies of the census.” | “Part 1 covers all 136 companies”
+   70. Table A.1: rows whose type, group or date of first designation differ from the script’s typing and grouping and the column date_first_designated: none
+   71. Table A.1 lists the companies in the order of the companies sheet: yes
+   72. Influence-operation outlets and their funders; business network of an influence-operation financier (companies by type): 14, 13
+       report: “their funders (14 companies)” | “financier identified by person code only as P-006 (13 companies in three groups)”
+   73. First US cyber designation of an influence-operation company (frame sheet, US-CYB rows, column companies): 15/03/2018
+       report: “Treasury first designated such outlets under the US cyber programme on 15/03/2018”
+   74. E-009: date and companies named: 15/03/2018, yes
+       report: “(E-009; A1 for the designations, B2 for the statement)”
+   75. C-077 to C-079: P-135 named in their summaries (companies sheet, column summary): yes
+       report: “Tulip Biz Pattaya Group Company Limited (C-077 to C-079)” | “P-135, whom it calls the primary administrator of the 911 S5 service”
+   76. C-077 to C-079: country of registration: TH
+   77. Types: 9
+       report: “The nine types of company are the report’s own classification”
+   78. Annex A file written: rows (columns company_id, type, group): 136
+   79. Influence-operation companies that Treasury designated for acting for the GRU or the FSB, typed as influence operations (Annex D.2; companies sheet, column summary): C-047, C-048, C-051, C-085
+       report: “(C-047, C-048, C-051, C-085)”
+   80. Integrity Technology Group (C-086) keeps the state-linked type: state
+       report: “keeps the state-linked type, as Integrity Technology Group does (C-086)”
+
+=== 5. State-linked contractors and institutes (chapter 3, sections 3.0 to 3.2; key judgement KJ-C; Annex B.2; Table D.4)
+   81. State-linked companies; their groups: 25, 22
+       report: “3.1 Twenty-five companies in 22 groups” | “The report classes 25 companies in 22 groups”
+   82. State-linked companies without a country_of_registration: C-016, C-036
+       report: “Chosun Expo and Huaying Haitai have no recorded country of registration” | “(C-016, C-036)”
+   83. State-linked companies by country (column country_of_registration): CN 7; IR 5; KP 1; RU 12
+       report: “12 are Russian, seven Chinese, five Iranian and one North Korean”
+   84. State-linked companies first designated up to 2020; of them Russian: 13, 8
+       report: “eight of the 13 first designated up to 2020 are tied to Russia”
+   85. State-linked companies first designated in 2024–2026: Chinese; the seventh: C-076, C-084, C-086, C-087, C-090, C-115, C-143
+       report: “(C-076, C-084, C-086, C-087, C-090, C-115) and the seventh to Russia (C-143)” | “Of the seven first designated in 2024–2026, six are tied to China”
+       C-001: companies sheet, C-001, [direct]: says ANO PO KSI "provided specialized training to the GRU"
+       C-002: companies sheet, C-002, [direct]: says the company "assisted the GRU in conducting signals intelligence operations"
+       C-003: companies sheet, C-003, [direct]: says Zorsecurity "provided the GRU with technical research and development"
+       C-006: companies sheet, C-006, [direct]: Treasury's release sm0158 says that during that time ITSec Team "performed work on behalf of the Iranian Government, including the IRGC"
+       C-008: companies sheet, C-008, [direct]: Treasury's release sm0332 says "The IRGC outsourced cyber intrusions to The Mabna Institute"
+       C-009: companies sheet, C-009, [direct]: for providing material and technological support to the FSB
+       C-010: companies sheet, C-010, [direct]: for providing material and technological support to the FSB
+       C-013: companies sheet, C-013, [direct]: for being owned or controlled by the FSB
+       C-016: companies sheet, C-016, [direct]: "an agency, instrumentality, or controlled entity of the Government of North Korea"
+       C-020: events sheet, E-019, [direct]: The company and P-043 were designated "for having materially assisted, sponsored, or provided financial, material, or technological support for, or goods or services to or in support of, the IRGC-EWCD"
+       C-036: events sheet, E-018, [charge]: worked for Huaying Haitai (C-036) and acted in association with the Chinese Ministry of State Security's Tianjin State Security Bureau
+       C-041: companies sheet, C-041, [direct]: provided material and technological support to the FSB
+       C-044: companies sheet, C-044, [direct]: a Russian government-controlled research institution
+       C-045: companies sheet, C-045, [direct]: "provided technical support to cyber operations conducted by the FSB, GRU, and SVR"
+       C-046: companies sheet, C-046, [direct]: "for providing support to the FSB"
+       C-052: companies sheet, C-052, [direct]: "for providing material support to the GRU"
+       C-066: companies sheet, C-066, [direct]: are all affiliated with Iran's Islamic Revolutionary Guard Corps (IRGC)
+       C-067: companies sheet, C-067, [direct]: are all affiliated with Iran's Islamic Revolutionary Guard Corps (IRGC)
+       C-076: companies sheet, C-076, [direct]: established in 2010 by the Hubei State Security Department as a front company
+       C-084: companies sheet, C-084, [direct]: "a Chengdu-based cybersecurity government contractor whose core clients are PRC intelligence services"
+       C-086: companies sheet, C-086, [direct]: The same release quotes the Deputy Attorney General: "This network, managed by a PRC government contractor, hijacked hundreds of thousands of private routers"
+       C-087: companies sheet, C-087, [direct]: its release jy2792 says "The MSS has maintained strong ties with multiple computer network exploitation companies, including Sichuan Juxinhe."
+       C-090: companies sheet, C-090, [staff]: "is a Shanghai-based cybersecurity company that has employed numerous known China-backed malicious cyber actors"
+       C-115: persons sheet, P-176, [charge]: Anxun Information Technology Co. Ltd. (C-115), conducted intrusions including "cyber-enabled transnational repression at the direction of the MPS officer defendants"
+       C-115: persons sheet, P-177, [charge]: Anxun Information Technology Co. Ltd. (C-115), conducted intrusions including "cyber-enabled transnational repression at the direction of the MPS officer defendants"
+       C-143: events sheet, E-155, [direct]: The UK states that the company remains associated with GRU Unit 29155
+   86. State-linked companies with a recorded state tie (companies, events and persons sheets, the rows above): C-001, C-002, C-003, C-006, C-008, C-009, C-010, C-013, C-016, C-020, C-036, C-041, C-044, C-045, C-046, C-052, C-066, C-067, C-076, C-084, C-086, C-087, C-090, C-115, C-143
+   87. Of the 25, ties that are government findings; charges: 23, 2
+       report: “in a government finding for 23 companies and in a charge for two”
+   88. Rows of the charges: event type of E-018; P-176 and P-177 first event and its type (persons sheet, column first_event): indictment, indictment, indictment
+   89. Release dates of the two charges (E-018, E-116): 20/12/2018, 05/03/2025
+       report: “the Department of Justice release of 20/12/2018 announcing charges” | “the Department’s release of 05/03/2025”
+   90. State-linked companies designated by a government other than the US (column designating_governments): 9
+       report: “Between them, the UK, the EU and Australia designate nine of the 25 state-linked companies, and their entries name the state body for three”
+   91. Of these, the three whose non-US entries name the state body (section 3.2) are among the nine: yes
+       report: “the UK’s for Chosun Expo and Wuhan Xiaoruizhi, and the UK’s and the EU’s for “Impuls” LLC. For the other five of the eight”
+   92. Ties by grade: B1, B2 coordinated, B2 one government, B3: 1, 2, 20, 2
+       report: “Treasury and the UK each tie Chosun Expo to the North Korean state in their own words and in separate actions (B1)” | “Two governments also state the ties of Wuhan Xiaoruizhi and “Impuls” LLC, but in designations coordinated on the same day (B2)” | “US designation documents state 20 (B2)” | “and that of Anxun Information Technology Co. Ltd., known as i-Soon, on the Department’s release of 05/03/2025 (B3)”
+   93. B2, one government: designated by the US alone; designated by other governments too: 16, 4
+       report: “Sixteen of these 20 companies are designated by the US and by no other government” | “The other four of the 20 are designated by other governments too”
+   94. B2, one government, designated by other governments too: C-020, C-044, C-045, C-086
+   95. Ties resting on US designation or charge documents alone; graded B2 in all: 22, 22
+       report: “For the other 22, the US is the only government whose designation and charge documents state it” | “US designation documents state 20 (B2) and Department of Justice releases announcing charges state two (B3)” | “The state tie of Huaying Haitai rests on the Department of Justice release of 20/12/2018 announcing charges”
+   96. B3 companies: designating governments: UK; EU, UK; EU
+       report: “The US has not designated them, and the UK and the EU, which do, name no state body for them”
+   97. Of the 16 designated by the US alone, the tie names a state body for the company itself; through its staff: 15, C-090
+       report: “for the company itself in 15 of the 16” | “For Shanghai Heiying it runs through its staff”
+   98. The White House fact sheet of 29/12/2016: companies (E-004): 29/12/2016, C-001, C-002, C-003
+       report: “The White House fact sheet of 29/12/2016” | “(C-001 to C-003)”
+   99. The 16 less the three of the fact sheet: 13
+       report: “For the other 13 of the 16, Treasury’s releases state it”
+  100. B1: Chosun Expo, designated by Treasury (C-016, date_first_designated): 06/09/2018
+       report: “Treasury designated it on 06/09/2018”
+  101. Coordinated designations: E-084 and E-085; E-154 and E-155 (events sheet, column date): 25/03/2024, 25/03/2024, 13/07/2026, 13/07/2026
+       report: “The US and the UK designated Wuhan Xiaoruizhi on 25/03/2024” | “designated “Impuls” LLC on 13/07/2026”
+  102. Companies named in joint advisories are among the 20: yes
+       report: “Five of the 20 companies whose tie rests on US designation documents are named”
+  103. Emennet Pasargad (C-020) is among the 20, outside the five: yes
+       report: “A sixth company, Emennet Pasargad”
+  104. The 20 less the five and Emennet Pasargad: 14
+       report: “names the other 14 of the 20”
+  105. State ties that no second government’s designation or joint advisory states; of them US alone: 17, 13
+       report: “The 17 are therefore the two companies whose tie rests on charges and 15 of the 20 whose tie rests on US designation documents: the 14 that no joint advisory names, and Emennet Pasargad. Thirteen of the 17 are designated by the US and by no other government” | “Only the United States states the tie for 17 of the 25 state-linked companies in the designation and charge documents and joint advisories that the report reviewed” | “Thirteen of the 17 are designated by the US and by no other government” | “For 17 of the 25 state-linked companies, only the United States states the tie” | “Thirteen of these 17 are designated by the US and by no other government”
+  106. Najee Technology and Afkar System Yazd: date of US designation: 14/09/2022, 14/09/2022
+       report: “AA22-257A, of 14/09/2022, the day of their US designation”
+  107. Companies only the US designated among those of the advisories (C-066, C-067, C-087): US, US, US
+       report: “Three of these five, Najee Technology Hooshmand Fater, Afkar System Yazd and Sichuan Juxinhe, are designated by the US and by no other government”
+  108. TsNIIKhM (C-044): designating governments: US; UK; AU
+       report: “For TsNIIKhM, the UK’s and Australia’s entries name none either”
+  109. Integrity Technology Group: UK and EU designations (E-138, E-146): UK FCDO / OFSI, 09/12/2025, Council of the European Union, 16/03/2026
+       report: “neither the UK’s entry of 09/12/2025 nor the EU’s of 16/03/2026” | “The EU’s entry for Integrity Technology Group names no state body, but”
+  110. Emennet Pasargad and AO AST: designated by more than one government: yes, yes
+       report: “For Emennet Pasargad and AO AST, which the EU also designates”
+  111. Forms of tie: state-controlled enterprises (C-013, C-044), from their summaries: yes, yes
+       report: “State-controlled enterprises: Kvant Scientific Research Institute (C-013) and the Central Scientific Research Institute of Chemistry and Mechanics (TsNIIKhM, C-044)”
+  112. Release links of the ties quoted in section 3.1 and Table 3.1 (columns official_notice_link and other_sources): yes, yes, yes, yes
+       report: “Treasury release (E-106)”
+  113. E-155 (UK) and E-154 (EU) name C-143: yes
+       report: “(C-143, E-154, E-155;”
+
+=== 6. Actor, operation and malware names (section 3.3; Table 3.1; Annex B, Table B.1)
+  114. Table 3.1: companies: 11
+       report: “For eleven of the 25 state-linked companies,” | “tie eleven of the 25 state-linked companies to actor, operation or malware names” | “tie eleven of the 25 to actor, operation or malware names”
+  115. Table 3.1: companies of the state-linked type: yes
+  116. Table 3.1: rows with no ATT&CK entry: 4
+  117. Table 3.1: state-controlled in Treasury’s descriptions (C-016, C-044; companies sheet, column summary), typed state-linked, in the table: C-016, C-044, yes, yes
+       report: “not all eleven companies are commercial firms. In Treasury’s descriptions, two are state-controlled: Chosun Expo (section 3.2) and TsNIIKhM, a Russian government-controlled research institution” | “an agency, instrumentality, or controlled entity of the Government of North Korea” | “a Russian government-controlled research institution”
+  118. Table 3.1: grade cells that give one grade, or grades per name for exactly the names of the first column: none
+       rows graded per name: C-016: B1 for WannaCry (US and EU) and APT38 (EU and Australia); B2 for Lazarus Group (EU)
+  119. Table 3.1: rows graded B1 (for every name, or where the cell grades per name, for at least one): C-016, C-086, C-115
+  120. Table 3.1: the companies of the identifier file’s actor, operation and malware names, with C-025 (identifier file, columns identifier_type and company_or_link_id): C-016, C-020, C-025, C-036, C-044, C-076, C-084, C-086, C-087, C-090, C-115, C-143
+  121. Table 3.1, C-036: names of the first column found in the dataset: none
+  122. Table 3.1, C-076: names of the first column found in the dataset: none
+  123. Table 3.1, C-086: names of the first column found in the dataset: none
+  124. Table 3.1, C-087: names of the first column found in the dataset: none
+  125. Table 3.1, C-090: names of the first column found in the dataset: none
+  126. Table 3.1, C-084: names of the first column found in the dataset: none
+  127. Table 3.1, C-115: names of the first column found in the dataset: none
+  128. Table 3.1, C-016: names of the first column found in the dataset: none
+  129. Table 3.1, C-044: names of the first column found in the dataset: none
+  130. Table 3.1, C-143: names of the first column found in the dataset: none
+  131. Table 3.1, C-020: names of the first column found in the dataset: none
+  132. Table B.1: rows: 12
+  133. Evil Corp (C-025) on the outside sheet; Dridex in its summary: yes
+       report: “the malware name Dridex to Evil Corp” | “eight companies of the census belong to the group named after it”
+
+=== 7. Companies by type and period of first designation (Table 4.1; section 2.7)
+  134. Table 4.1, State-linked contractors and institutes: total and by period (column date_first_designated): 25, 13, 5, 7
+  135. Table 4.1, Procurement intermediaries for state-linked suppliers: total and by period (column date_first_designated): 7, 6, 1, 0
+  136. Table 4.1, Cybercrime groups and their businesses: total and by period (column date_first_designated): 11, 6, 0, 5
+  137. Table 4.1, Crypto exchanges and payment services: total and by period (column date_first_designated): 11, 0, 5, 6
+  138. Table 4.1, Hosting and network infrastructure: total and by period (column date_first_designated): 14, 0, 0, 14
+  139. Table 4.1, Commercial spyware and exploit brokers: total and by period (column date_first_designated): 9, 0, 0, 9
+  140. Table 4.1, Companies tied to scam compounds: total and by period (column date_first_designated): 32, 0, 3, 29
+  141. Table 4.1, Business network of an influence-operation financier: total and by period (column date_first_designated): 13, 10, 3, 0
+  142. Table 4.1, Influence-operation outlets and their funders: total and by period (column date_first_designated): 14, 6, 7, 1
+  143. Table 4.1, all companies: total and by period: 136, 41, 24, 71
+  144. Table 4.1, all companies, recomputed: 136, 41, 24, 71
+  145. Groups with a supplier-type company first designated in the period, of the groups with a company first designated in it: 0 of 19, 4 of 13, 11 of 21
+       report: “Suppliers were in none of the 19 groups with a company first designated up to 2020” | “They were in four of the 13 groups of 2021–2023 and in 11 of the 21 groups of 2024–2026”
+  146. Table 4.1, row "Supplier types, groups": 0 of 19, 4 of 13, 11 of 21
+  147. Table 4.1, row "Supplier types, companies": total and by period: 66, 0 of 41, 8 of 24, 58 of 71
+  148. Supplier-type companies first designated in 2024–2026: 58 of 71
+       report: “Companies tied to scam compounds account for 29 of the 58”
+  149. Companies designated under section 1(a)(iii)(D) in E-127 and E-149 (events sheet, column summary): 20
+       report: “without the 20 Cambodian companies designated as owned or controlled by, or acting for, individuals designated in the same action”
+  150. Table 4.1, last row: supplier types without the 20: 46, 0 of 41, 8 of 24, 38 of 51
+  151. Without the 20: supplier-type companies of 2024–2026; their groups unchanged: 38 of 51, yes
+       report: “and the count by group is unchanged”
+  152. Supplier types without the spyware and exploit sellers, 2024–2026: groups; companies: 9 of 21, 49
+       report: “nine of the 21 groups of 2024–2026 and made up 49 of the 71”
+  153. Hosting and crypto-exchange groups alone, by period (types hosting and network infrastructure; crypto exchanges and payment services): 0 of 19, 3 of 13, 6 of 21
+       report: “none was among the 19 groups of up to 2020, three among the 13 of 2021–2023 and six among the 21 of 2024–2026”
+  154. Commercial spyware and exploit brokers: 9
+       report: “nine commercial spyware and exploit brokers”
+  155. Supplier-type companies of 2021–2023: C-057, C-059, C-060, C-061, C-064, C-068, C-069, C-070
+       report: “Four of the eight supplier companies of 2021–2023”
+  156. Of them, first designated outside a cyber programme (first cyber designation in a later year); their groups: C-064, C-068, C-069, C-070, 2
+       report: “Four of the eight supplier companies of 2021–2023, in two of the four groups” | “so Garantex and the Cambodian scam-compound network (Bavet and Sihanoukville) count in both 2021–2023 and 2024–2026” | “Their first designations in 2021–2023 came outside a cyber programme”
+  157. Their first designations: C-064 (E-059, US Russia programme); C-068 to C-070 (E-081, UK Global Human Rights regime): 05/04/2022, 07/12/2023, 07/12/2023, 07/12/2023, yes, yes
+       report: “Garantex Europe OÜ was designated under the US Russia programme on 05/04/2022 (E-059)” | “Global Human Rights regime on 07/12/2023 (E-081)”
+  158. Their first cyber designation, by year: 2025
+       report: “Their first cyber designation came in 2025 (E-125, E-127)”
+
+=== 8. Suppliers alongside operators (key judgement KJ-B; sections 4.0, 4.1 and 4.6; Figure 4.1)
+  159. Groups with a supplier-type company: 13
+       report: “it rests on only 13 supplier groups”
+       supplier groups of 2021–2023: Cambodian scam-compound network (Bavet and Sihanoukville); Chatex network; Garantex; SUEX
+  160. Supplier groups of 2024–2026 by type: hosting, crypto exchange, spyware or exploits, scam compounds: 4, 2, 2, 3
+       report: “four hosting, two crypto-exchange, two spyware or exploit and three scam-compound groups”
+       supplier groups of 2024–2026: Aeza Group; Cambodian scam-compound network (Bavet and Sihanoukville); Cambodian scam-compound network (Crown Resorts and associates); Cryptex; Democratic Karen Benevolent Army scam-compound network; Funnull; Garantex; Intellexa Consortium; Media Land; Operation Zero network; Zservers
+  161. Hosting companies designated under the UK, EU or Australian cyber programmes (column programmes): C-088, C-089, C-112, C-113
+       report: “The EU also acted against hosting companies inside the 319 days”
+  162. Years of those designations (events sheet: UK, EU and Australian designations naming them): 2025, 2026
+  163. EU listing of Media Land, LLC and ML.Cloud, LLC (E-153); their first designations by the US and the UK (E-133, E-134; companies sheet, column date_first_designated): 13/07/2026, yes, 19/11/2025, 19/11/2025, 19/11/2025, 19/11/2025, yes
+       report: “on 13/07/2026 it listed Media Land, LLC and ML.Cloud, LLC, which the US and the UK had designated on 19/11/2025”
+  164. Australia’s designation of Media Land, LLC and ML.Cloud, LLC: instrument of E-136 (events sheet, column date) and listing in effect (companies sheet, column summary): 19/11/2025, yes
+       report: “and Australia on 20/11/2025” | “Australia’s listings took effect the next day”
+  165. Last first designation of a hosting company, exchange or payment service; days to the cut-off: 19/11/2025, 319
+       report: “No hosting company, crypto exchange or payment service entered the census in the 319 days” | “entered the census in the 319 days between the last such first designation on 19/11/2025 and the cut-off”
+  166. Companies first designated in 2026; their groups: 28, 3
+  167. E-149: companies named; all in one group: 24, Cambodian scam-compound network (Crown Resorts and associates)
+       report: “The US action of 23/04/2026 (E-149) designated 24 companies”
+  168. E-149: date: 23/04/2026
+  169. Scam-compound companies of 2024–2026; from E-149; designated under section 1(a)(iii)(D): 29, 24, 20
+       report: “one US action accounts for 24 of the 58 supplier companies first designated in 2024–2026” | “Companies tied to scam compounds account for 29 of the 58”
+  170. Inside the 319 days: US cyber-programme first designations of supplier companies (E-143, E-149): 24/02/2026, yes, C-116, C-117, C-118, 23/04/2026, yes, 24
+       report: “the three companies of the Operation Zero network on 24/02/2026 and the 24 companies of the Cambodian scam-compound network (Crown Resorts and associates) on 23/04/2026 (E-143, E-149)”
+  171. Of the 20 designated under section 1(a)(iii)(D), those of E-149: 18
+       report: “Twenty Cambodian companies, 18 of them from the action of 23/04/2026”
+  172. Hosting companies; years of first designation: 14, 2025
+       report: “all 14 hosting companies were first designated in 2025”
+  173. Hosting companies, exchanges and payment services first designated in 2026: none
+       report: “No hosting company, crypto exchange or payment service entered the census in the 319 days”
+  174. Years 2021 to 2026 with a first designation of a supplier-type company: 2021, 2022, 2023, 2024, 2025, 2026
+       report: “a company of a supplier type was first designated in every year from 2021 to 2026”
+  175. Years in which a supplier-type company’s first designation was a cyber designation (first cyber designation on the date of first designation): 2021, 2024, 2025, 2026
+       report: “though in 2022 and 2023 only under programmes other than a cyber programme”
+       Figure 4.1, companies and groups by year of first designation and type (types as in Annex A):
+         2016: companies 3, groups 3; State-linked 3
+         2017: companies 3, groups 2; State-linked 1, Influence operation 2
+         2018: companies 11, groups 6; State-linked 5, Procurement intermediary 2, Influence operation 4
+         2019: companies 10, groups 3; State-linked 1, Cybercrime 6, Financier’s network 3
+         2020: companies 14, groups 6; State-linked 3, Procurement intermediary 4, Financier’s network 7
+         2021: companies 16, groups 8; State-linked 3, Exchange, payment 4, Financier’s network 3, Influence operation 6
+         2022: companies 5, groups 4; State-linked 2, Procurement intermediary 1, Exchange, payment 1, Influence operation 1
+         2023: companies 3, groups 1; Tied to scam compounds 3
+         2024: companies 15, groups 7; State-linked 2, Cybercrime 5, Exchange, payment 1, Spyware, exploits 6, Influence operation 1
+         2025: companies 28, groups 11; State-linked 4, Exchange, payment 5, Hosting, network 14, Tied to scam compounds 5
+         2026: companies 28, groups 3; State-linked 1, Spyware, exploits 3, Tied to scam compounds 24
+
+=== 9. The services, by function, and the governments’ words (Table 4.2; sections 4.2 to 4.4)
+  176. Table 4.2, Zservers: companies; years of first designation: Zservers (2), 2025
+       report: “Zservers (2), 2025”
+  177. Table 4.2, Aeza Group: companies; years of first designation: Aeza Group (7), 2025
+       report: “Aeza Group (7), 2025”
+  178. Table 4.2, Media Land: companies; years of first designation: Media Land (4), 2025
+       report: “Media Land (4), 2025”
+  179. Table 4.2, Funnull: companies; years of first designation: Funnull (1), 2025
+       report: “Funnull (1), 2025”
+  180. Table 4.2, SUEX: companies; years of first designation: SUEX (1), 2021
+       report: “SUEX (1), 2021”
+  181. Table 4.2, Chatex network: companies; years of first designation: Chatex network (3), 2021
+       report: “Chatex network (3), 2021”
+  182. Table 4.2, Garantex: companies; years of first designation: Garantex (6), 2022 and 2025
+       report: “Garantex (6), 2022 and 2025”
+  183. Table 4.2, Cryptex: companies; years of first designation: Cryptex (1), 2024
+       report: “Cryptex (1), 2024”
+  184. Table 4.2, 911 S5 network: companies; years of first designation: 911 S5 network (3), 2024
+       report: “911 S5 network (3), 2024”
+  185. Table 4.2, Intellexa Consortium: companies; years of first designation: Intellexa Consortium (6), 2024
+       report: “Intellexa Consortium (6), 2024”
+  186. Table 4.2, Operation Zero network: companies; years of first designation: Operation Zero network (3), 2026
+       report: “Operation Zero network (3), 2026”
+  187. Table 4.2, Evil Corp: companies; years of first designation: Evil Corp (8), 2019 and 2024
+       report: “Evil Corp (8), 2019 and 2024”
+  188. Table 4.2, scam compounds: groups; companies; years: 3, 32, 2023, 2026
+       report: “Three groups (32), 2023 to 2026”
+  189. The 911 S5 network and Evil Corp are typed as cybercrime: cybercrime
+       report: “The 911 S5 network and Evil Corp are typed as cybercrime groups and their businesses”
+  190. Table 4.2: supplier groups with ransomware or malware named (column "Ransomware or malware named"), of the supplier groups (Annex A types): Aeza Group, Garantex, Intellexa Consortium, Media Land, Zservers, 13
+       report: “These documents name ransomware or malware for five of the 13 supplier groups: Zservers, Aeza Group, Media Land, the Garantex crypto exchange and the Intellexa Consortium.”
+  191. Table 4.2: statements and names found in the rows its cells cite (companies, events and outside sheets, all columns): none
+  192. Table 4.2, Zservers: the events cited for LockBit name it (events sheet, column summary): E-107, E-109
+       report: “LockBit (E-107, E-109)”
+  193. Table 4.2: P-153 (LockBit) and P-188 (Ryuk), persons sheet, column role_description: yes, yes
+       report: “LockBit, linked by the UK’s statement of reasons to a member of the group, identified by person code only as P-153” | “as P-188”
+  194. Groups whose rows name LockBit (company summaries, summaries of the events labelled with the group, role descriptions of persons linked to its companies or to an outside-sheet entity of the group): Evil Corp, Garantex, Media Land, Zservers
+       report: “LockBit ransomware appears in the designation documents of four groups, three of them suppliers”
+  195. Of them, supplier groups: 3
+       report: “LockBit ransomware appears in the designation documents of four groups, three of them suppliers”
+  196. 109.120.136[.]0/24 (I-339): maintained by Media Land LLC’s maintainer; EU listing of Media Land LLC (E-153): yes, 13/07/2026
+       report: “had been maintained by the maintainer of a second designated hosting provider, Media Land, LLC, from 30/10/2025 to 15/06/2026”
+  197. NetCrafters OÜ’s domains: day of registration (I-335, column description): yes
+       report: “Both were registered on 19/12/2025 through the registrar REG.RU”
+  198. Media Land: LockBit named by the US and the UK on 19/11/2025 and the EU on 13/07/2026 (C-112, E-134, E-153): yes, 19/11/2025, 13/07/2026
+       report: “the US and the UK in actions coordinated on 19/11/2025, and the EU in a separate action on 13/07/2026”
+  199. E-093, column summary: "more than 200,000": yes
+       report: “a botnet of more than 200,000 consumer devices”
+  200. E-138, column summary: "over 260,000": yes
+       report: “over 260,000 compromised devices worldwide”
+  201. E-103, column summary: "approximately 81,000": yes
+       report: “approximately 81,000 firewall devices”
+  202. E-089, column summary: "23 domains and over 70 servers": yes
+       report: “seized 23 domains, over 70 servers”
+  203. E-089, column summary: "about $30 million": yes
+       report: “about $30 million”
+  204. Table C.2, parts 1 and 2: companies of the column "Dataset row": C-093, C-109, C-110, C-112, C-113
+       report: “(C-093, C-109, C-110, C-112, C-113; Annex C, Table C.2)”
+  205. Companies whose rows cite RIPE Database pages (companies sheet, columns official_notice_link and other_sources): those of Table C.2; number; all of the hosting type: yes, 5, yes
+       report: “The five are Aeza Group LLC; Datavice MCHJ; Hypercore Ltd; Media Land, LLC; and ML.Cloud, LLC” | “The five are Aeza Group LLC; Datavice MCHJ; Hypercore Ltd; Media Land, LLC; and ML.Cloud, LLC” | “RIPE Database pages for Aeza Group LLC (C-093), Datavice MCHJ (C-109), Hypercore Ltd (C-110), Media Land, LLC (C-112) and ML.Cloud, LLC (C-113)” | “Parts 1 and 2 give those cited in the dataset for Aeza Group LLC (C-093), Datavice MCHJ (C-109), Hypercore Ltd (C-110), Media Land, LLC (C-112), ML.Cloud, LLC (C-113)”
+  206. Table C.2, parts 1 and 2: rows whose page is not cited in one of the dataset rows named (companies and links sheets, all columns): none
+
+=== 10. Designations and law-enforcement actions (section 4.5; section 2.7; Annex D.9, Table D.6)
+  207. OFAC designation events (events sheet: government US Treasury / OFAC, event_type designation): 50
+       report: “Fifteen of the 50 designation events by OFAC” | “OFAC’s designation events are the 50 designations whose acting body is US Treasury / OFAC” | “15 of the 50 designation events by OFAC came within seven days”
+  208. E-004: acting body: yes
+       report: “the President’s listing of companies in the annex to E.O. 13757 (E-004)”
+  209. US law-enforcement actions (events sheet, column government), by event_type: 34, indictment 20; seizure 10; complaint 4
+       report: “34 US law-enforcement actions (20 indictments, ten seizures and four criminal complaints)”
+  210. Groups with a US law-enforcement action: 19
+       report: “concerning 19 of the 47 groups” | “the census records 34 such actions concerning 19 of its 47 groups”
+  211. Table D.6: OFAC designations within seven days of a law-enforcement action concerning the same group: E-010, E-014, E-022, E-029, E-038, E-057, E-072, E-084, E-088, E-094, E-098, E-102, E-114, E-131, E-159
+  212. Pairs; of them on the same day: 15, 12
+       report: “Twelve of them came on the same day” | “Twelve of the 15 designations so paired came on the same day as a law-enforcement action” | “The count of 15 of OFAC’s 50 designation events within seven days” | “Fifteen of the census’s 50 records of OFAC designations came within seven days”
+  213. Media Land: OFAC designation of Media Land, LLC and ML.Cloud, LLC (E-133), indictment of both (E-156), days between; E-156 outside the pairs: 19/11/2025, yes, 14/07/2026, indictment, yes, 237, no
+       report: “The indictment of Media Land, LLC and ML.Cloud, LLC was unsealed on 14/07/2026, 237 days after OFAC designated the two companies on 19/11/2025 (E-133, E-156; Table 4.2)”
+  214. Table D.6, E-010: date, group, actions and their offsets in days: yes
+          E-011 indictment +0 days
+  215. Table D.6, E-014: date, group, actions and their offsets in days: yes
+          E-015 complaint +0 days
+  216. Table D.6, E-022: date, group, actions and their offsets in days: yes
+          E-023 indictment +0 days; E-024 complaint +0 days
+  217. Table D.6, E-029: date, group, actions and their offsets in days: yes
+          E-030 complaint +0 days
+  218. Table D.6, E-038: date, group, actions and their offsets in days: yes
+          E-039 indictment +0 days
+  219. Table D.6, E-057: date, group, actions and their offsets in days: yes
+          E-053 indictment -7 days
+  220. Table D.6, E-072: date, group, actions and their offsets in days: yes
+          E-073 indictment +0 days
+  221. Table D.6, E-084: date, group, actions and their offsets in days: yes
+          E-086 indictment +0 days
+  222. Table D.6, E-088: date, group, actions and their offsets in days: yes
+          E-087 indictment -4 days; E-089 seizure +1 days
+  223. Table D.6, E-094: date, group, actions and their offsets in days: yes
+          E-095 seizure +0 days; E-096 indictment +0 days
+  224. Table D.6, E-098: date, group, actions and their offsets in days: yes
+          E-101 indictment +0 days
+  225. Table D.6, E-102: date, group, actions and their offsets in days: yes
+          E-103 indictment +0 days
+  226. Table D.6, E-114: date, group, actions and their offsets in days: yes
+          E-113 seizure -1 days; E-115 indictment +0 days
+  227. Table D.6, E-131: date, group, actions and their offsets in days: yes
+          E-132 seizure +0 days
+  228. Table D.6, E-159: date, group, actions and their offsets in days: yes
+          E-158 indictment -6 days
+  229. Pairs concerning a state-linked group: 9
+       report: “nine of the 15 concern state-linked groups”
+  230. E-015, E-053 and E-115: filing or return dates in their summaries: yes, yes, yes
+       report: “(E-015, 08/06/2018), the indictment concerning TsNIIKhM (E-053, June 2021) and the indictments concerning the Shanghai Heiying group (E-115, 02/05/2018 and 28/03/2023)” | “(E-015, E-053, E-115)”
+  231. E-113: dated to the authorisation of the seizure warrants: yes
+       report: “The exception is the FBI’s seizure of an account and internet domains concerning the Shanghai Heiying group (E-113), which carries the date on which the seizure warrants were authorised”
+
+=== 11. The Garantex chain (chapter 5; Figure 5.1)
+  232. C-064: 18/11/2019: yes
+       report: “The Estonian register records Garantex Europe OÜ from 18/11/2019”
+  233. E-059: 05/04/2022: yes
+       report: “On 05/04/2022 the US designated the company under its Russia programme”
+  234. C-064: 20/04/2022: yes
+       report: “Articles of association dated 20/04/2022, 15 days after the US designation”
+  235. E-062: 04/05/2022: yes
+       report: “On 04/05/2022 the UK designated the company”
+  236. C-064: 20/03/2024: yes
+       report: “The Estonian register deleted the company on 20/03/2024”
+  237. E-111: 24/02/2025: yes
+       report: “On 24/02/2025, 341 days after the Estonian register deleted Garantex Europe OÜ”
+  238. E-118: 06/03/2025: yes
+       report: “On 06/03/2025 the US Secret Service seized three domains”
+  239. E-119: 07/03/2025: yes
+       report: “On 07/03/2025 the Department of Justice announced”
+  240. E-125: 14/08/2025: yes
+       report: “the US designated the company again, now under its cyber programme”
+  241. C-100: 23/12/2024: yes
+       report: “OFAC’s entry gives Grinex as established on 23/12/2024”
+  242. C-091: 02/09/2024: yes
+       report: “According to OFAC’s entries, A7 LLC was established on 02/09/2024”
+  243. C-102: 13/12/2024: yes
+       report: “Old Vector LLC in Kyrgyzstan on 13/12/2024”
+  244. C-091: 20/05/2025: yes
+       report: “the UK designated A7 LLC on 20/05/2025”
+  245. E-126: 20/08/2025: yes
+       report: “Grinex and Old Vector LLC on 20/08/2025”
+  246. E-123: 15/07/2025: yes
+       report: “listed “A7 OOO” under its Moldova regime on 15/07/2025”
+  247. E-129: 23/10/2025: yes
+       report: “On 23/10/2025 the Council listed Grinex, Old Vector LLC and A7 LLC”
+  248. C-100: 24/02/2026: yes
+       report: “Australia’s listings of Grinex and Old Vector LLC took effect on 24/02/2026”
+  249. C-097: 16/06/2026: yes
+       report: “The UK designated them on 16/06/2026”
+  250. E-157: 23/07/2026: yes
+       report: “the EU listed them on 23/07/2026 under Regulation (EU) No 269/2014 (C-097, C-098; E-152, E-157)”
+  251. Garantex Europe OÜ: first US designation to the articles renaming it: 15
+       report: “renamed Kihonzi Buzhaga OÜ by articles of association dated 20/04/2022, 15 days after its first US designation on 05/04/2022” | “Articles of association dated 20/04/2022, 15 days after the US designation”
+  252. Garantex Europe OÜ: deletion to the EU listing of “Garantex” (E-111); to the second US designation (E-125): 341, 512
+       report: “341 days after the Estonian register deleted the exchange’s Estonian company, Garantex Europe OÜ” | “512 days after the deletion, the US designated the company again”
+  253. Kihonzi Buzhaga OÜ: in the summary of C-064, not in its aliases: yes, no
+       report: “appears in none of the list entries recorded for the company (C-064, column aliases)”
+  254. L-33: the register entry of 21/04/2022 ending the board member’s tenure: yes
+       report: “On 21/04/2022 the Estonian register entered the new name and the end of the tenure” | “uses the name the company had not carried since 21/04/2022”
+  255. L-37 and L-46: Companinvest OÜ’s share from 14/04/2022 ("66,66" and 66.67%): yes, yes
+       report: “The list of shareholders of 14/04/2022” | “gives Companinvest OÜ two thirds of the shares”
+  256. L-54: entry petition 2721456 and RIP VC INC.: yes, RIP VC INC.
+       report: “filed with entry petition 2721456” | “RIP VC INC.”
+  257. E-059, column summary: Conti figure: yes
+       report: “including nearly $6 million from the ransomware group Conti”
+  258. C-064, column summary: over $100 million: yes
+       report: “over $100 million of Garantex’s known transactions”
+  259. E-118: over $26 million frozen; three domains: yes, yes
+       report: “froze over $26 million in cryptocurrency transactions”
+  260. E-125: companies named (column companies_named), Garantex Europe OU first; individuals (people_named_count): 5, Garantex Europe OU, 3
+       report: “designated five further companies: Grinex, A7 LLC, A7 Agent, A71 and Old Vector LLC. It also designated three Garantex executives”
+  261. E-125, column summary: InDeFi Bank (C-101) and Exved (C-099), outside the census: yes
+       report: “two entities outside the census, InDeFi Bank and Exved (E-125; Table D.5)”
+  262. E-119: individuals charged: P-178, P-179
+       report: “identified by person code only as P-178 and P-179”
+  263. P-178 among the executives of E-125: yes
+       report: “The individual identified as P-178 is among the three Garantex executives that the US designated on 14/08/2025 (E-125)”
+  264. Links of the UK’s statements of reasons for firms serving Garantex, Grinex or A7: firms (column name); countries (column country): 7, AE, GE, KG, NG, PA, RU, SV
+       report: “Seven are cited for services to or association with Garantex, Grinex or A7 LLC” | “Arvix LLC, registered in Georgia” | “Nueva Cryptologia, registered in El Salvador” | “Huobi Global S.A., registered in Panama” | “Gimli Trade LLC-FZ, registered in the United Arab Emirates” | “KIFIKO LLC, registered in Kyrgyzstan” | “Pilot Finance Limited, registered in Nigeria” | “Trace Road LLC, registered in Russia” | “(L-35, L-45, L-50, L-67 to L-70, L-72”
+  265. Each of those links rests on a UK statement (column evidence): yes
+  266. Huobi Global S.A.: L-45 and L-68: HUOBI GLOBAL S.A., HUOBI GLOBAL S.A., C-064, C-091
+       report: “(L-45, L-68)”
+  267. C-091, column summary: two further firms of the UK notice of 26/05/2026: yes
+       report: “The other two, designated by the UK on 26/05/2026, are Alistera Limited and Limited Liability Company “Diamond Estate”, both with addresses in Moscow” | “The census therefore names the two firms only in its summary of A7 LLC”
+  268. Firms in UK statements: seven of the links and two of the C-091 summary: 9
+       report: “None of the nine firms is designated under a cyber programme”
+  269. C-081, column summary: Garantex named in Treasury’s designation of Cryptex: yes
+       report: “Treasury’s designation of Cryptex on 26/09/2024 names Garantex”
+  270. Grinex and Old Vector: programmes: US-CYB; GB-RUS; AU-RUSSIA; EU-UKR, US-CYB; GB-RUS; AU-RUSSIA; EU-UKR
+       report: “The UK and Australia designate both under their Russia regimes, and the EU under Regulation (EU) No 269/2014, one of its Russia- and Ukraine-related regimes (C-100, C-102; E-126, E-129, E-142)”
+  271. Garantex group: companies holding a cyber designation of the UK, the EU or Australia (column programmes): none
+       report: “A screen of the four governments’ cyber-programme entries therefore finds the chain only on the US list” | “The United Kingdom, the European Union and Australia designate none of them under a cyber programme”
+  272. Chapter 5, Bottom Line: the chain’s six companies, by name (companies sheet, column name_as_listed): GARANTEX EUROPE OU, GRINEX, A7 LIMITED LIABILITY COMPANY, A7 AGENT LIMITED LIABILITY COMPANY, A71 LIMITED LIABILITY COMPANY, OLD VECTOR LLC
+       report: “Besides Garantex Europe OÜ and Grinex, the chain takes in A7 LLC, A7 Agent and A71, all registered in Russia, and Old Vector LLC”
+  273. Chapter 5: A7 LLC, A7 Agent and A71 registered in Russia; designating governments of the six (column designating_governments): RU, RU, RU, C-100, C-102, yes
+       report: “all registered in Russia” | “The UK acts against all six under its Russia regime and the EU under Regulation (EU) No 269/2014” | “Australia acts against two, Grinex and Old Vector LLC, under its Russia regime”
+  274. Chapter 5: the six under the UK Russia regime and the EU Regulation (EU) No 269/2014 (column programmes, GB-RUS and EU-UKR): yes
+       report: “The UK acts against all six under its Russia regime and the EU under Regulation (EU) No 269/2014”
+  275. Chapter 5: Grinex, established to the seizures and to its designation; deletion to the second US designation: 73, 234, 512
+       report: “established on 23/12/2024, 73 days before the seizures of Garantex’s domains and servers on 06/03/2025” | “The US designated Grinex on 14/08/2025, 234 days after its establishment” | “512 days after the Estonian register deleted Garantex Europe OÜ”
+  276. Garantex group: companies (Annex A): 6
+       report: “The US designated all six companies under its cyber programme on 14/08/2025” | “The United Kingdom, the European Union and Australia designate none of them under a cyber programme”
+  277. Garantex group: first US cyber designation (frame sheet): 2025-08-14
+       report: “The US designated all six companies under its cyber programme on 14/08/2025”
+  278. Garantex group: EU programmes include the Moldova regime (EU-MDA): C-091
+       report: “The EU also acts against A7 LLC under its Moldova regime”
+
+=== 12. The Aeza chain: dates and intervals (chapter 6; Table 9.1; Annex C, Table C.3)
+  279. Aeza Group LLC: first designated; Hypercore Ltd: designated (companies sheet): 01/07/2025, 19/11/2025
+       report: “On 01/07/2025 the US designated Aeza Group LLC” | “On 19/11/2025 Treasury stated”
+  280. Aeza International designated by the UK (E-128); Aeza Group LLC by the UK (E-135): 19/09/2025, 19/11/2025
+       report: “the UK designated Aeza International on 19/09/2025 and Aeza Group LLC on 19/11/2025”
+  281. L-73, column evidence: the dates and counts of the four objects and of the 103 (21 statements): yes
+       report: “Of the 194 address objects” | “103 of them carried such records in earlier versions” | “56 objects took NetCrafters OÜ’s organisation seconds or minutes after a maintainer of each was entered” | “hypcore-mnt for 13 and rt-monster-mnt for 43” | “56 took NetCrafters OÜ’s organisation on 03/02/2026, each while one of the object’s own maintainers was in NetCrafters OÜ’s mnt-ref. That ground rests on 13 of the 56. They took the organisation after hypcore-mnt was entered in the mnt-ref, and on Assumption 4 hypcore-mnt then acted for those who controlled Hypercore Ltd. The US Treasury says that Aeza Group used Hypercore Ltd to move its IP infrastructure after the US designated Aeza Group LLC on 01/07/2025. The other 43”
+  282. Hypercore Ltd incorporated after the first designation (C-110, date_established): 2
+       report: “Hypercore Ltd was incorporated in the UK on 03/07/2025, two days after” | “on 03/07/2025, two days after the first designation”
+  283. 213.176.67[.]0/24 created as AezaNet (08/07/2025, L-73) after the first designation; after Hypercore’s incorporation: 7, 5
+       report: “seven days after the first designation and five after”
+  284. HYPERCORE-NL (10/10/2025, L-73) before the second designation: 40
+       report: “The renaming, 40 days before the US listed Hypercore Ltd” | “was renamed HYPERCORE-NL 40 days before the US designated Hypercore Ltd” | “It was renamed HYPERCORE-NL on 10/10/2025, 40 days before Hypercore’s designation”
+  285. Description “Hypercore Ltd” (18/12/2025, L-73) after the second designation: 29
+       report: ““Hypercore Ltd” from 18/12/2025, 29 days after that designation”
+  286. HyperCore-Network (25/12/2025, L-73) after Hypercore’s dissolution (23/12/2025, C-110): 2
+       report: “renamed HyperCore-Network on 25/12/2025, two days after Hypercore’s dissolution”
+  287. 104.238.29[.]0/24 renamed NetCrafters (30/07/2026, L-73) after the first and the second designation: 394, 253
+       report: “on 30/07/2026, 394 days after the first designation and 253 after the second” | “carried names containing “Aeza” for up to 394 days after the first designation”
+  288. NetCrafters OÜ’s organisation object (30/11/2025, L-73) after the second designation: 11
+       report: “was created on 30/11/2025, 11 days after the second designation”
+  289. NetCrafters OÜ registered (22/04/2025, Estonian register) before the first designation: 70
+       report: “registered in Estonia on 22/04/2025, 70 days before the first designation”
+  290. aeza-mnt added to Datavice’s mnt-ref (26/02/2026, C-109) after its designation: 99
+       report: “On 26/02/2026, 99 days after the US designated Datavice MCHJ” | “first listed aeza-mnt, a maintainer named for Aeza, 99 days after Datavice MCHJ’s designation”
+  291. Datavice: LIR object (17/07/2025, C-109) and IPv6 allocation (18/07/2025, C-109) after establishment: 14, 15
+       report: “LIR organisation object, the one it holds as a member of the RIPE NCC, 14 days after establishment; IPv6 allocation 15 days after” | “Datavice MCHJ became a registry member of the RIPE NCC 14 days later”
+  292. Companies House removed Hypercore’s addresses (28/10/2025, C-110) before the designation; Gazette notice (11/11/2025, C-110) before it: 22, 8
+       report: “Twenty-two days before the listing, Companies House removed the addresses” | “Companies House removed the registered office and service addresses in Hypercore’s application for incorporation 22 days” | “eight days after the notice” | “strike-off eight days before that designation”
+  293. Hypercore Ltd designated to dissolved (23/12/2025, C-110): 34
+       report: “34 days after the US designated it on 19/11/2025”
+  294. Aeza Group LLC’s LIR object (29/12/2025) after the second designation: 40
+       report: “on 29/12/2025, 40 days after the second designation”
+  295. Media Land LLC listed by the EU (E-153) to the RIPE NCC’s restriction remark (03/09/2026): 52
+       report: “and 52 days after the EU listed it on 13/07/2026”
+  296. AS211522 registered again (10/07/2025) after the first designation: 9
+       report: “registered again nine days after the first designation”
+  297. AS203273 (03/12/2025) after NetCrafters OÜ’s organisation object (30/11/2025): 3
+       report: “on 03/12/2025, three days after its organisation object”
+  298. IPv6 assignments announced by NetCrafters OÜ’s network (04/06/2026) after they took its name (26/05/2026, L-73): 9
+       report: “since 04/06/2026, nine days after they took NetCrafters OÜ’s name”
+  299. 213.176.67[.]0/24 and 104.238.29[.]0/24 still announced on 26/10/2026, after taking the organisation (03/02/2026 and 01/08/2026): 265, 86
+       report: “265 days after 213.176.67[.]0/24 took NetCrafters OÜ’s organisation and 86 days after 104.238.29[.]0/24 did”
+  300. Aeza’s feed of 22/09/2026, after objects took the organisation (01/08/2026 to 03/02/2026): 52, 231
+       report: “On that day they had been under NetCrafters OÜ’s organisation for 52 to 231 days”
+  301. AS210644 announcements to 26/10/2026 after the first designation: 482
+       report: “and still 360 in the two weeks up to 26/10/2026, 482 days later” | “It still announced 360 in the two weeks up to 26/10/2026, the latest period read and 482 days after the designation”
+  302. AS210644 transferred to Aeza International (18/09/2023) after its incorporation (C-094, date_established): 17
+       report: “17 days after Aeza International’s incorporation”
+  303. C-109, column summary: LIR object of 17/07/2025, allocation of 18/07/2025, mnt-ref of 26/02/2026: yes
+       report: “aeza-mnt and nine other maintainers were added to the mnt-ref”
+  304. C-110, column summary: acts of 28/10/2025 and 11/11/2025; section 1002A: yes
+       report: “On 28/10/2025 Companies House removed from the public register” | “On 11/11/2025 it published the First Gazette notice”
+  305. C-110: sole director holding 75% or more of the shares: yes
+       report: “It had a sole director, who held 75% or more of its shares”
+  306. C-095 and C-096: established; owned by Aeza Group (column summary): 23/07/2024, 27/09/2024, yes
+       report: “23/07/2024 as the date of establishment of Cloud Solutions LLC” | “27/09/2024 as that of Aeza Logistic LLC” | ““100% owned by Aeza Group””
+  307. Smart Digital Ideas DOO and Aeza International: years of establishment: 2022, 2023
+       report: “dates from 2022 and Aeza International, Ltd. from 2023”
+  308. E-133: Hypercore, Datavice and Smart Digital Ideas designated on 19/11/2025: 19/11/2025, yes
+       report: “the day the US designated Hypercore Ltd, Smart Digital Ideas DOO and Datavice MCHJ”
+  309. Aeza group: companies the EU designated (column designating_governments): none
+       report: “The EU has listed no company of Aeza Group”
+
+=== 13. Companies tied to scam compounds (chapter 7; Table 11.1)
+  310. Companies tied to scam compounds; with a US cyber designation (programmes holding US-CYB); registered in Cambodia; in Thailand; in Myanmar (column country_of_registration): 32, 32, 30, C-106, C-107
+       report: “the US has designated under its cyber programme 32 companies tied to scam compounds: 30 registered in Cambodia, one in Thailand and one in Myanmar” | “The report classes all 32 companies as tied to scam compounds” | “From 08/09/2025 the US designated under its cyber programme 32 companies tied to scam compounds”
+  311. Scam-compound groups: Cambodian scam-compound network (Bavet and Sihanoukville), Cambodian scam-compound network (Crown Resorts and associates), Democratic Karen Benevolent Army scam-compound network
+       report: “three scam-compound groups”
+  312. Companies of the Bavet and Sihanoukville network (E-127), of the DKBA network (E-131) and of the Crown Resorts network (E-149); dates of the three actions; names of the two DKBA companies: 6, 2, 24, 08/09/2025, 12/11/2025, 23/04/2026, TRANS ASIA INTERNATIONAL HOLDING GROUP THAILAND COMPANY LIMITED, TROTH STAR COMPANY LIMITED
+       report: “On 08/09/2025 it designated six companies of the Cambodian scam-compound network of Bavet and Sihanoukville (E-127)” | “On 12/11/2025 it designated two companies tied to the armed group Democratic Karen Benevolent Army: Trans Asia International Holding Group Thailand Company Limited, registered in Thailand, and Troth Star Company Limited, registered in Myanmar (E-131)” | “On 23/04/2026 it designated 24 companies of the Cambodian scam-compound network of Crown Resorts and associates (E-149)”
+  313. Of the 30, under section 1(a)(iii)(D); under 1(a)(iii)(C): 20, 10
+       report: “Twenty of the 30 Cambodian companies” | “The other ten Cambodian companies are designated under section 1(a)(iii)(C)” | “Twenty of the 30 registered in Cambodia are designated as owned or controlled by”
+  314. Of the 30 Cambodian companies, designated in E-149 (Crown Resorts group, all first designated on 23/04/2026): 24, yes
+  315. Designated by the UK first, on 07/12/2023 (E-081): C-068, C-069, C-070
+       report: “The UK had designated three of the ten Cambodian companies of section 1(a)(iii)(C) on 07/12/2023 under its Global Human Rights regime (E-081)” | “T C Capital Co Ltd (C-070); Heng He Casino for Heng He Bavet Property Co Ltd (C-068); and K.B. Hotel for K B Hotel Co Ltd (C-069)”
+  316. E-081: names designated: GOLDEN SUN SKY ENTERTAINMENT CO., LTD.; HENG HE CASINO; K.B. HOTEL
+       report: “Golden Sun Sky Entertainment Co., Ltd. for T C Capital Co Ltd (C-070); Heng He Casino for Heng He Bavet Property Co Ltd (C-068); and K.B. Hotel”
+  317. Section 7.1 and Annex A: the businesses listed are the 20 designated under section 1(a)(iii)(D): C-103, C-104, C-119, C-120, C-122, C-123, C-124, C-127, C-128, C-129, C-130, C-132, C-133, C-134, C-135, C-136, C-138, C-139, C-141, C-142
+       report: “Besides the three banks, four water and electricity companies and three hotel and accommodation businesses” | “three are banks. Treasury’s releases call HH Bank” | “HH Bank Cambodia PLC (C-103)” | “Anco Specialized Bank Ltd (C-122)” | “Heng Feng Cambodia Bank PLC (C-128)” | “Four are water and electricity companies” | “(C-123)” | “(C-133)” | “(C-135)” | “(C-136)” | “Three are hotels and accommodation” | “(C-127)” | “(C-134)” | “(C-139)” | “Of the remaining ten of the 20” | “(C-104)” | “(C-119)” | “(C-120)” | “(C-124)” | “(C-129)” | “(C-130)” | “(C-132)” | “(C-138)” | “(C-141)” | “(C-142)”
+  318. Banks designated under section 1(a)(iii)(D): C-103, C-122, C-128
+       report: “Among them are three Cambodian banks, HH Bank Cambodia PLC, Anco Specialized Bank Ltd and Heng Feng Cambodia Bank PLC” | “(section 7.1; C-103, C-122, C-128; C-123, C-133, C-135, C-136)”
+  319. K B Hotel (C-069): among the ten Cambodian companies designated under section 1(a)(iii)(C), not (D); Nan Tian (C-137) likewise (Annex A, T13r130): yes, yes, yes
+       report: “The UK had designated three of the ten Cambodian companies of section 1(a)(iii)(C)” | “and K.B. Hotel for K B Hotel Co Ltd (C-069)”
+  320. C-139: owned or controlled by, or acting for, P-207 and P-211: yes
+       report: “For Xihu Resort Hotel Co Ltd (C-139), a.k.a. Xi Hu International Hotel Co Ltd, the sector is drawn from its names in OFAC’s entry. Treasury also says that the company operates a Sihanoukville casino”
+  321. Table 11.1: Cambodian companies in two actions; under section 1(a)(iii)(D): 30, 2, 20
+       report: “The US actions of 08/09/2025 and 23/04/2026 designated 30 Cambodian companies tied to scam compounds. Twenty of them”
+
+=== 14. The 19 companies whose register was read (Part 2; section 8.1; Table 8.1; Figure 8.1; section 2.9; Annex D.5)
+  322. Companies whose register was read (column register_searched Y); the others: 19, 117
+       report: “Chapter 8 rests on the 19 of the 136 companies whose register was read” | “Of the 136 companies, 117 are outside the EU, EEA, UK and Serbian company registers” | “for the 117 companies outside the EU, EEA, UK and Serbian company registers” | “GAP-01 asks what company registers record for the 117 companies”
+  323. Their groups; their types: 9, 5
+       report: “They belong to nine of the census’s 47 groups and to five of its nine types”
+  324. Table 8.1: rows: C-014, C-023, C-037, C-038, C-042, C-043, C-057, C-059, C-061, C-063, C-064, C-072, C-073, C-074, C-075, C-088, C-094, C-110, C-114
+       report: “Table 8.1. The 19 companies whose register was read.”
+  325. Table 8.1, column Register: rows that differ from country_of_registration: C-023
+  326. C-023: country of registration; register read: SC, CZ (branch of a Seychelles company)
+       report: “CZ (branch of a Seychelles company)”
+  327. Countries of the registers read: 10
+       report: “the registers of the ten countries of Table 8.1”
+  328. Table 8.1, column First designated: rows that differ from date_first_designated: none
+  329. Table 8.1, column List record: rows "Removed on 13/03/2026 (E-144)" are those with date_delisted 13/03/2026: C-037, C-038, C-043, C-063
+  330. Table 8.1, column List record: rows "Still listed on 02/10/2026", as the summaries state: C-023, C-057
+  331. Of the 19, designated by the US; by the UK, the EU or Australia (column designating_governments): 18, 3
+       report: “The US has designated 18 of the 19” | “The UK has designated three of them: Garantex Europe OÜ; XHOST Internet Solutions LP; and Aeza International, Ltd.”
+  332. Table 8.1 caption: of the 19, designated by the US under its cyber programme and not removed (columns designating_governments, programmes, date_delisted): 14
+       report: “All 14 of the 19 that the US designated and did not remove were on the SDN List of 18/09/2026”
+  333. Table 9.1: Intellexa S.A. director-manager resigned 74 days before designation (column summary): yes, 74
+       report: “Intellexa S.A.: director-manager resigned 74 days before the US designation of 05/03/2024 (C-074)”
+  334. Of the 19, without a date_established (Figure 8.1 line starting at the first designation): C-023
+       report: “Linburg Industries Ltd. (C-023) is registered in the Seychelles and has no date in column date_established, so its line starts on its first designation”
+       id     register  established  first designated  removed from a list  name as listed
+       C-014  SK        18/12/2014   21/08/2018        -                    LACNO S.R.O.
+       C-023  CZ        -            30/09/2019        -                    LINBURG INDUSTRIES LTD.
+       C-037  FI        23/01/2012   23/09/2020        13/03/2026           ACEX OY
+       C-038  FI        26/07/2013   23/09/2020        13/03/2026           GCH FINLAND OY
+       C-042  FI        03/03/2011   23/09/2020        -                    OPTIMA FREIGHT OY
+       C-043  FI        23/02/2015   23/09/2020        13/03/2026           UNICUM TRADE OY
+       C-057  CZ        25/09/2018   21/09/2021        -                    SUEX OTC, S.R.O.
+       C-059  LV        18/01/2021   08/11/2021        -                    CHATEXTECH SIA
+       C-061  EE        15/01/2018   08/11/2021        -                    IZIBITS OU
+       C-063  FI        25/09/2020   31/03/2022        13/03/2026           QUANTLOG OY
+       C-064  EE        18/11/2019   05/04/2022        -                    GARANTEX EUROPE OU
+       C-072  HU        16/06/2017   05/03/2024        -                    CYTROX HOLDINGS ZARTKORUEN MUKODO RESZVENYTARSASAG
+       C-073  IE        30/01/2020   05/03/2024        -                    INTELLEXA LIMITED
+       C-074  GR        11/03/2020   05/03/2024        -                    INTELLEXA S.A.
+       C-075  IE        28/11/2019   05/03/2024        -                    THALESTRIS LIMITED
+       C-088  GB        31/01/2022   11/02/2025        -                    XHOST Internet Solutions LP
+       C-094  GB        01/09/2023   01/07/2025        -                    AEZA INTERNATIONAL, LTD.
+       C-110  GB        03/07/2025   19/11/2025        -                    HYPERCORE LTD
+       C-114  RS        05/10/2022   19/11/2025        -                    SMART DIGITAL IDEAS DOO
+  335. Days of access of the 19 rows (column date_accessed): 29/08/2026, 18/09/2026
+       report: “For the 19 companies registered or holding a registered branch in the EU, EEA, UK and Serbian company registers, those days run from 29/08/2026 to 18/09/2026”
+
+=== 15. How seven companies ended, and four kinds of divergence (sections 8.2 to 8.4; key judgement KJ-D; Table D.4)
+       C-014 SK ended 07/12/2021 [owner]
+       C-061 EE ended 13/03/2024 [register]
+       C-064 EE ended 20/03/2024 [register]
+       C-094 GB ended 24/03/2026 [register]
+       C-110 GB ended 23/12/2025 [register]
+       C-072 HU ended 22/04/2024 [not settled]
+       C-059 LV ended 29/11/2022 [not settled]
+  336. Companies ended in the register, by how: owner 1; register 4; not settled 2
+       report: “Seven of the 19 companies have ended in their registers” | “Seven of the 19 have ended in their registers” | “one by an act of its owner, four by an act of the register and two in circumstances” | “All seven of the 19 that have ended were on the SDN List on 26/10/2026”
+  337. Companies with no end recorded: 12
+       report: “For the other 12 of the 19 the registers record no end”
+  338. KJ-D: of the 19 on the SDN List (US-designated, not removed), those not ended in their registers (the other seven): C-023, C-042, C-057, C-073, C-074, C-075, C-114
+  339. Ended companies: groups: 5
+       report: “The seven belong to five groups” | “the assessment rests on the seven of the 19 that have ended in their registers, and these belong to only five groups” | “the seven belong to only five groups” | “the seven ended companies belong to only five groups” | “The five groups are the Divetechnoservices evasion network”
+  340. Ended companies: summaries ending "It was still listed on the SDN List on 26/10/2026."; date_delisted empty: C-014, C-061, C-064, C-094, C-110, C-072, C-059
+       report: “were on the SDN List on 26/10/2026 (C-014, C-059, C-061, C-064, C-072, C-110, C-094” | “all seven were on the SDN List on 26/10/2026”
+  341. Table 8.1: ended companies are the rows "On the SDN List on 26/10/2026": C-014, C-059, C-061, C-064, C-072, C-094, C-110
+  342. Lacno s.r.o.: designated to its partner’s decision (17/12/2020): 849
+       report: “849 days after its designation”
+  343. Aeza International: designated to dissolved: 266
+       report: “on 24/03/2026, 266 days after the US designated it on 01/07/2025”
+  344. Cytrox Holdings: designated to deleted: 48
+       report: “48 days after the US designated it on 05/03/2024”
+  345. Chatextech SIA: decision of the State Revenue Service on the day of designation: yes, 08/11/2021
+       report: “a decision of 08/11/2021, the day the US designated the company, suspending its economic activity”
+  346. Izibits OÜ: authorisation withdrawn on the day of designation: yes, 08/11/2021
+       report: “withdrew an authorisation from Izibits OÜ, a company of the Chatex network, on 08/11/2021, the day the US designated that company”
+  347. Aeza International: accounts and confirmation statement filed: yes
+       report: “accounts on 17/04/2025 and a confirmation statement on 09/06/2025”
+  348. Finnish companies of the 19: C-037, C-038, C-042, C-043, C-063
+       last end of a tax-register entry: C-037 30/09/2022, C-038 14/03/2023, C-042 21/11/2022, C-043 30/09/2022, C-063 21/11/2022
+  349. Finnish companies removed from the SDN List on 13/03/2026: days after the last end of a tax-register entry, least and most: C-037, C-038, C-043, C-063, 1095, 1260
+       report: “as ending between 30/09/2022 and 14/03/2023, 1,260 to 1,095 days before their removal”
+  350. Optima Freight Oy (C-042): not removed; linked to Divetechnoservices (C-010) in its entry: , yes
+       report: “Not among the removals of 13/03/2026”
+  351. The four removed: linked to P-079 (column summary): yes
+       report: “The removals match the links of the four companies’ SDN List entries to P-079”
+  352. E-144: Federal Register notice of 07/04/2026; no reason stated: yes
+       report: “the Federal Register notice of 07/04/2026 states a reason”
+  353. Intellexa S.A.: suspensions in the register’s list; the notice of 18/10/2025 not in it; lifted 05/03/2026; again on 02/06/2026: yes
+       report: “registration suspended on 14/10/2023, 21/03/2024, 16/12/2024 and 11/12/2025” | “GEMI announcement no. 5601458, not in the register’s list of suspensions”
+  354. Intellexa S.A.: first suspension to the US designation: 143
+       report: “The Greek register’s first suspension of Intellexa S.A. for unpublished accounts also came before the company’s designation: on 14/10/2023, 143 days before the US designation of 05/03/2024”
+  355. Intellexa Limited and Thalestris Limited: last annual return 30/09/2022; next due 30/09/2023 (column summary): yes
+       report: “give 30/09/2022 as the date of their last annual return”
+  356. Finnish freight companies: managing director recorded from formation (column summary): yes
+       report: “The Finnish Trade Register records P-079 as managing director of ACEX Oy, GCH Finland Oy, Optima Freight Oy and Unicum Trade Oy, from each company’s formation”
+
+=== 16. Companies and resources set up or renamed around a designation (chapter 9; key judgement KJ-A; Table 9.1; Annex D.3, Table D.1)
+       registration or establishment to designation: C-063 552 days, C-100 234 days, C-109 139 days, C-110 139 days
+  357. The four: registration or establishment to designation, least and most (columns date_established and date_first_designated): 139, 552
+       report: “The US listed the new companies 139 to 552 days after their registration or establishment”
+  358. Groups of the four: Optima Freight companies, Garantex, Aeza Group, Aeza Group
+       report: “Quantlog Oy, of the Finnish Optima Freight companies; Hypercore Ltd and Datavice MCHJ, of Aeza Group; and Grinex, of the Garantex crypto exchange” | “In two of the five groups the record shows no company formed after a designation”
+  359. Quantlog Oy: E-031 (designation of P-079); business ID (summary); Trade Register (date_established): 23/09/2020, 2, yes
+       report: “On 23/09/2020 the US designated Optima Freight Oy (E-031; A1). It also designated an individual identified by person code only as P-079 for acting for or on behalf of that company (E-031, E-058; A1). The Finnish Business Information System dates Quantlog Oy’s business ID from the next day, and the Finnish Trade Register records the company from 25/09/2020, two days after the designation”
+  360. Quantlog Oy: registration to designation: 552
+       report: “The US designated Quantlog Oy on 31/03/2022, 552 days after its registration”
+  361. Quantlog Oy: extract gives P-079 no role; individuals’ data removed (column summary): yes, yes
+       report: “The company’s extract gives P-079 no role, but the register has removed the data of one or more individuals from it”
+  362. Hypercore Ltd and Datavice MCHJ: established after the first Aeza designation; to their designation: 2, 2, 139, 139
+       report: “two days after the US designated Aeza Group LLC” | “The US designated Hypercore Ltd and Datavice MCHJ on 19/11/2025, 139 days after their formation”
+  363. Of the four, those registered or established two days after the first designation of a company of their group (columns date_established, date_first_designated): C-063, C-109, C-110
+       report: “Three of the four companies were registered or established two days after the US first designated companies of their group” | “Three were registered or established two days after the US first designated companies of their group”
+  364. Grinex: established to designation: 234
+       report: “The US designated Grinex on 14/08/2025, 234 days after its establishment”
+  365. Grinex: established (C-100) after the first US designation of Garantex Europe OÜ (C-064, column date_first_designated; E-059): 23/12/2024, 05/04/2022, yes, yes
+       report: “OFAC’s entry records Grinex as established in Kyrgyzstan on 23/12/2024 (C-100; B2), after the US first designated Garantex’s Estonian company, Garantex Europe OÜ, on 05/04/2022 (E-059; A1)”
+  366. Grinex: seizures of domains and servers, and their date (E-118): 06/03/2025, yes
+       report: “It dates the transfer of Garantex customer deposits to Grinex to the period immediately following the seizures of Garantex’s domains and servers on 06/03/2025”
+  367. Smart Digital Ideas DOO: registered to the first Aeza designation: 1000
+       report: “Smart Digital Ideas DOO was registered on 05/10/2022, 1,000 days before the US designated Aeza Group LLC on 01/07/2025”
+  368. Companies of Table D.1 registered in Serbia, Uzbekistan and Kyrgyzstan (column country_of_registration): UZ, RS, KG
+       report: “Smart Digital Ideas DOO is registered in Serbia, Datavice MCHJ in Uzbekistan and Grinex in Kyrgyzstan (C-114, C-109, C-100)”
+  369. SUEX OTC: executives changed (08/09/2021) to designation: 13
+       report: “13 days before the US designation of 21/09/2021” | “SUEX OTC, s.r.o.: executives replaced 13 days before”
+  370. Aeza International: director replaced (16/05/2025) and reinstated (08/06/2025) before designation: 46, 23
+       report: “replaced by a second 46 days before the US designation of 01/07/2025” | “reinstated 23 days before it”
+  371. Intellexa: auditors resigned (19/07/2023) the day after the Entity List listing (18/07/2023): 1, yes, yes
+       report: “effective 19/07/2023” | “the auditors resigned the day after a public action other than a designation took effect. The US Commerce Department’s addition of Intellexa Limited”
+  372. Intellexa S.A.: director-manager resigned (22/12/2023) to designation: yes, 74
+       report: “on 22/12/2023, 74 days before the US designated the three companies on 05/03/2024”
+  373. XHOST Internet Solutions LP: registered (date_established); limited partner’s contribution (L-65): 31/01/2022, yes
+       report: “registered at Companies House as a limited partnership on 31/01/2022” | “with a contribution of “£2 (cash)””
+  374. Table 9.1: Datavice MCHJ, two days by OFAC’s date (date_established after the Aeza designation): 2
+       report: “Datavice MCHJ, two days by OFAC’s date (C-109)”
+  375. Table 9.1: three companies with addresses in Russia and three registered in Hong Kong (columns address_as_listed and country_of_registration): C-015, C-054, C-056, HK, HK, HK
+       report: “three companies with addresses in Russia (Vela-Marine Ltd.; OOO Yunidzhet; and Trans Logistik, OOO; C-015, C-054, C-056) and three registered in Hong Kong”
+  376. Table D.1: companies: C-015, C-033, C-034, C-035, C-042, C-054, C-056, C-063, C-100, C-109, C-110, C-114
+       report: “Table D.1 lists 12 companies in five groups that Treasury states were set up or used to evade a designation”
+  377. Table D.1: companies; groups: 12, 5
+       report: “the 12 such companies of Table D.1, in five groups”
+  378. Table D.1: companies registered in the EU, EEA or UK (column country_of_registration): C-042, C-063, C-110
+       report: “Three of the 12 companies of Table D.1 are registered in the EU, EEA or UK: Optima Freight Oy and Quantlog Oy in Finland and Hypercore Ltd in the UK (C-042, C-063, C-110)”
+  379. Table D.1: rows whose year or group differ from the companies sheet and Annex A: none
+  380. Table D.1: companies whose date_established falls after the first designation of a company of their group; groups with none (columns date_established, date_first_designated): C-063, C-100, C-109, C-110, Divetechnoservices evasion network, P-006 sanctions-evasion network (Sudan, Hong Kong, Thailand)
+       report: “The four are the only ones of the 12 that the record shows formed after a designation concerning their group” | “In two of the five groups the record shows no company formed after a designation”
+  381. Optima Freight Oy designated on 23/09/2020 in E-031: 2020-09-23, yes
+       report: “On 23/09/2020 the US designated Optima Freight Oy (E-031; A1)”
+  382. Table D.1: of the other eight, those formed before the first designation of a company of their group, and those with no date of establishment (columns date_established, date_first_designated): 8, C-042, C-054, C-114, C-015, C-033, C-034, C-035, C-056
+       report: “Of the other eight, three were formed before any designation concerning their group, and five have no recorded date of establishment”
+  383. The four set up after a designation are among the 12: yes
+       report: “The four are the only ones of the 12 that the record shows formed after a designation concerning their group”
+  384. Not counted: Emennet Pasargad’s own renaming (E-038); first designated in 2019: yes, 2019
+       report: ““rebranded itself to evade U.S. sanctions”” | “(C-020, E-038)”
+  385. Not counted: C-102, C-091, C-031, C-032, C-021 to C-023: none
+  386. Companies first designated in 2026 whose summaries state evasion, circumvention or succession: none
+
+=== 17. Divergence between governments and the limits of screening (chapter 10; key judgement KJ-E; Table 10.1)
+  387. Companies designated by the US alone (column designating_governments "US"): 102
+       report: “Of the 136 companies, 102 have been designated by the United States and by no other government, as have all the companies of 25 of the census’s 47 groups” | “The 102 companies that no government but the US has designated include Special Technology Center”
+  388. Special Technology Center (C-002): designated by the US alone; the UK, EU and Australian entries give a similar name and OFAC’s website but are not matched (column identification): US, yes
+       report: “list a company of similar name with the website that OFAC’s entry gives, but the census does not match their entries to Special Technology Center”
+  389. Companies designated by the UK, the EU or Australia; of them, by the US as well: 34, 30
+       report: “The other 34 of the 136 companies are designated by the UK, the EU or Australia, 30 of them by the US as well” | “A screen of the UK, EU and Australian lists together finds only 34 of the 129” | “a screen of the UK, EU and Australian lists together finds only 34. Confined”
+  390. Groups all of whose companies the US alone designated: 25
+       report: “as have all the companies of 25 of the census’s 47 groups”
+  391. Evil Corp: its companies designated by the US alone; E-099 and E-100, designations of the group by the UK and Australia (columns government and group): US, UK FCDO / OFSI, Australian Minister for Foreign Affairs, Evil Corp, Evil Corp
+       report: “The UK and Australia acted against one of those 25 groups, Evil Corp, by designating individuals, not companies (E-099, E-100)”
+  392. Companies holding a cyber designation of the UK, the EU or Australia; having held one (column programmes): 12, 13, C-062
+       report: “Of the 34, 12 hold a designation under the UK, EU or Australian cyber regime” | “Confined to their cyber-regime entries, the three lists find only 12”
+       the twelve: C-016, C-020, C-036, C-044, C-076, C-086, C-088, C-089, C-112, C-113, C-115, C-143
+  393. United World International (C-062): removed from the UK Cyber regime on 05/07/2022 (E-071): 05/07/2022, delisting, yes
+       report: “One of the 22, United World International, was under the UK Cyber regime until the UK removed it on 05/07/2022 (C-062, E-071)”
+  394. Of the 34, designated by those governments under other regimes only; with United World International: 21, 22
+       report: “The other 22 are designated by those governments under other regimes only: Russia- and Ukraine-related regimes, human-rights regimes, and the regimes for Sudan, the Central African Republic and Moldova (companies sheet, columns designating_governments and programmes)” | “Confined to their cyber-regime entries, the three lists find 12 (section 10.1)”
+  395. Companies not designated by the US: C-036, C-088, C-115, C-143
+       report: “A screen of the US list alone finds 125 of the 129. It misses XHOST Internet Solutions LP (C-088)” | “It also misses three companies that the UK and the EU designate: Tianjin Huaying Haitai Science and Technology Development Co. Ltd (C-036), tied to APT10; Anxun Information Technology Co. Ltd., known as i-Soon (C-115); and “Impuls” LLC (C-143), tied to GRU Unit 29155 (Table 3.1)” | “a Zservers company that only the UK designates as an entity of its own (Table 10.1)”
+  396. Companies with no recorded removal (date_delisted empty); of them, missed by a screen of the US list alone: 129, 4
+       report: “Of the 129 companies still listed by at least one of the four governments at the data cut-off” | “a screen of the US list alone misses four. They are” | “the 136 minus the seven that OFAC removed from the SDN List”
+  397. The four companies a screen of the US list alone misses: number of groups: 4
+       report: “for the US list, which misses the fewest, it rests on only four companies in four groups” | “the assessment rests on only four companies in four groups, and the UK and Australia disagree on whether one of them” | “for the US list the assessment rests on these four companies in four groups”
+  398. The seven removed by OFAC are not the seven ended companies: none
+  399. Of the 129, designated by the US (a screen of the US list alone finds them): 125
+       report: “A screen of the US list alone finds 125 of the 129” | “a screen of the US list alone misses four”
+  400. Of the 129, found by a screen of each list alone (UK, EU, Australia): each finds no more than 34, and the US list misses the fewest: 29, 24, 11, yes, US
+       report: “so a screen of any one of them alone finds no more than 34” | “for the US list, which misses the fewest”
+  401. Of the 129, missed by a screen of the UK, EU or Australian list alone: at least 129 less 34 (section 10.0: each finds no more than 34): yes
+       report: “A screen of any other government’s list alone misses at least 95 of the 129”
+  402. Of the 129, designated by another government: 34
+  403. The UK designated four companies before the US: C-068 to C-070 (07/12/2023 to 08/09/2025); A7 LLC (20/05/2025 to 14/08/2025): 07/12/2023, 07/12/2023, 07/12/2023, 20/05/2025, 641, 86, yes, yes
+       report: “The US designated them on 08/09/2025, 641 days later (C-068 to C-070; E-081, E-127)” | “The UK designated A7 LLC on 20/05/2025, 86 days before the US did on 14/08/2025”
+  404. E-120: UK designation of A7 LLC on 20/05/2025: 20/05/2025, UK FCDO / OFSI
+       report: “(C-091; E-120, E-125)”
+  405. EU after the US: Integrity Technology Group (E-146); Media Land LLC (E-153): 437, 236
+       report: “The EU listed Integrity Technology Group on 16/03/2026, 437 days after the US designated it on 03/01/2025” | “The EU listed Integrity Technology Group on 16/03/2026, 437 days after the US designated it on 03/01/2025 (C-086, E-146), and Media Land, LLC on 13/07/2026, 236 days after the US designated it on 19/11/2025 (E-153)” | “and Media Land, LLC on 13/07/2026, 236 days after the US did” | “The EU listed Integrity Technology Group on 16/03/2026, 437 days after the US designated it”
+  406. Aeza International designated by the UK two months before Aeza Group LLC (E-128, E-135): 19/09/2025, 19/11/2025
+       report: “The UK designated Aeza International, Ltd. 80 days later, on 19/09/2025, and the parent, Aeza Group LLC, 141 days later, on 19/11/2025 (C-093, C-094; E-128, E-135)”
+  407. Aeza Group LLC and Aeza International, Ltd.: first designated by the US on 01/07/2025 (column date_first_designated); days to the UK designations (E-128, E-135): 01/07/2025, 01/07/2025, 80, 141
+       report: “The US designated Aeza Group LLC and Aeza International, Ltd. on 01/07/2025” | “80 days later, on 19/09/2025” | “141 days later, on 19/11/2025”
+  408. Zservers: US and UK on 11/02/2025, Australia with effect from 12/02/2025 (C-089); E-109 dated the day before: 11/02/2025, yes, 11/02/2025
+       report: “against Zservers on 11/02/2025 and against Media Land on 19/11/2025, the US and the UK designated on the day of each action” | “and Australia’s listings took effect the next day (C-089, C-112; E-109, E-136)”
+  409. Media Land LLC: US and UK on 19/11/2025; Australia (E-136) dated 19/11/2025, effective the next day: 19/11/2025, 19/11/2025
+       report: “against Zservers on 11/02/2025 and against Media Land on 19/11/2025, the US and the UK designated on the day of each action” | “and Australia’s listings took effect the next day (C-089, C-112; E-109, E-136)”
+  410. Zservers and Aeza groups: companies the EU designated: none
+       report: “no company of the Aeza or Zservers groups”
+  411. Table 10.1: companies (columns summary and identification of each state the two sides): C-088, C-110, C-064, C-091
+       report: “Table 10.1 sets out the four cases.”
+  412. Companies first designated from 2021; of them, by the US alone: 95, 70
+       report: “Of the 95 companies first designated from 2021” | “70 have been designated by the US and by no other government: about three in four, as have 102 of all 136”
+  413. First census companies under the US, EU and UK cyber programmes (events sheet: government, legal_authority): 29/12/2016, 30/07/2020, 31/12/2020
+       report: “The US cyber programme designated its first companies of the census on 29/12/2016 (E-004), the EU on 30/07/2020 and the UK on 31/12/2020” | “on 31/12/2020 (E-027, E-028, E-033, E-034)”
+  414. E-027 and E-028: the EU’s designations of 30/07/2020, of Huaying Haitai (C-036) and Chosun Expo (C-016): 30/07/2020, Council of the European Union, C-036, 30/07/2020, Council of the European Union, C-016
+       report: “(E-027, E-028, E-033, E-034)”
+  415. First listing under Australia’s cyber framework of a census company (C-089; E-109), dated the day the instrument was registered: 11/02/2025
+  416. Urgent-procedure designations by reference to another government (E-047 to E-051, E-062): E-047, E-048, E-049, E-050, E-051, E-062
+       report: “by reference to another government’s designation, is not an independent confirmation (E-047 to E-051, E-062)”
+
+=== 18. Base rates of the forecasts (section 11.1; sections 3.4 and 4.6; key judgements; Annex D.3; Table D.3)
+  417. First state-linked company of the census (column date_first_designated): 29/12/2016
+  418. State-linked: 12-month periods ending 04/10/2018 to 04/10/2026 with a company entering: 2018, 2020, 2021, 2022, 2024, 2025, 2026
+       report: “seven of the nine periods ending 04/10/2018 to 04/10/2026” | “all but those ending 04/10/2019 and 04/10/2023”
+  419. State-linked: complete calendar years 2017–2025 with a company entering: 2017, 2018, 2020, 2021, 2022, 2024, 2025
+       report: “in seven of the nine complete calendar years 2017–2025, all but 2019 and 2023” | “seven of the nine complete calendar years 2017–2025”
+  420. State-linked: with the period ending 04/10/2017: 8
+  421. State-linked first designated in the period ending 04/10/2019 and in 2019: C-020, C-020
+       report: “the one company of this type first designated in the period ending 04/10/2019 and in 2019”
+  422. Emennet Pasargad: first designated (E-019, E.O. 13606); first cyber designation: 13/02/2019, yes, 16/03/2026
+       report: “on 13/02/2019 under E.O. 13606” | “The US designated it on 13/02/2019 under E.O. 13606, and its first cyber designation came only on 16/03/2026, when the EU listed it (C-020)”
+  423. First hosting company, exchange or payment service: SUEX OTC (C-057): C-057, 21/09/2021
+       report: “SUEX OTC, s.r.o., was designated (21/09/2021)”
+  424. Hosting, exchange and payment types: periods ending 04/10/2022 to 04/10/2026 with a company entering: 2022, 2024, 2025, 2026
+       report: “four of the five periods ending 04/10/2022 to 04/10/2026” | “None entered in the period ending 04/10/2023”
+  425. Hosting, exchange and payment types: calendar years 2022–2025: 2024, 2025
+       report: “and in two of the four complete calendar years 2022–2025” | “two of the four complete calendar years 2022–2025”
+  426. Period ending 04/10/2024: companies counted; days from designation to the end of the period: C-081, 8
+       report: “designated on 26/09/2024, eight days before it ended (C-081)” | “Cryptex alone”
+  427. Garantex Europe OÜ: first designated; first cyber designation: 05/04/2022, 14/08/2025
+       report: “Garantex Europe OÜ, first designated on 05/04/2022 under the US Russia programme” | “its first cyber designation came only on 14/08/2025, when the US designated it again (C-064)”
+  428. Table D.1 companies: first (C-015): C-015, 21/08/2018
+       report: “after the period in which the first of them was designated (21/08/2018)”
+  429. Table D.1 companies: periods ending 04/10/2019 to 04/10/2026 with one entering: 2020, 2021, 2022, 2025, 2026
+       report: “in five of the eight periods ending 04/10/2019 to 04/10/2026” | “04/10/2020, 04/10/2021, 04/10/2022, 04/10/2025 and 04/10/2026”
+  430. Table D.1 companies counted in the period ending 04/10/2026: their date of first designation: 19/11/2025
+       report: “The last holds the US designations of Aeza Group’s Hypercore Ltd, Datavice MCHJ and Smart Digital Ideas DOO on 19/11/2025”
+  431. Table D.1 companies: calendar years 2019–2025: 2020, 2021, 2022, 2025
+       report: “such companies entered the census in four of the seven years 2019–2025: 2020, 2021, 2022 and 2025”
+  432. Companies set up after a designation: first (Quantlog Oy): C-063, 31/03/2022
+       report: “Quantlog Oy, was designated (31/03/2022)”
+  433. Companies set up after a designation: periods ending 04/10/2023 to 04/10/2026; calendar years 2023–2025: 2025, 2026, 2025
+       report: “entered in two of the four periods after the one in which the first of them” | “those ending 04/10/2025 and 04/10/2026” | “one of the three complete calendar years 2023–2025”
+  434. First Chinese state-linked company (C-036): C-036, 30/07/2020
+       report: “The count starts after the period of the first such designation, on 30/07/2020”
+  435. Chinese state-linked: periods ending 04/10/2021 to 04/10/2026: 2024, 2025, 2026
+       report: “entered the census in three of the six periods ending 04/10/2021 to 04/10/2026” | “those ending 04/10/2024, 04/10/2025 and 04/10/2026”
+  436. Chinese state-linked: calendar years 2021–2025: 2024, 2025
+       report: “it entered in two of the five years 2021–2025: 2024 and 2025”
+  437. Chinese state-linked companies first designated from 2024: companies; days; first and last; days from the last to the cut-off: 6, 6, 25/03/2024, 09/12/2025, 299
+       report: “first designated on six days between 25/03/2024 and 09/12/2025” | “no Chinese state-linked company was first designated in the 299 days from 09/12/2025 to the cut-off”
+  438. Chinese state-linked companies of 2024–2026, of the state-linked of that period: 6, 7
+       report: “Six of the seven state-linked companies first designated in 2024–2026 are Chinese” | “six of the seven first designated in 2024–2026 to China”
+  439. AS210644: days from the first designation to 26/10/2026: 482
+       report: “still 360 in the two weeks up to 26/10/2026, the latest period read, 482 days after the designation” | “It still announced 360 in the two weeks up to 26/10/2026, the latest period read and 482 days after the designation”
+  440. AS210644, the two windows of section 6.3: the earlier ends on the day of the first designation (C-093, date_first_designated) and is as long as the later: 01/07/2025, 14, 14
+       report: “The IPv4 blocks among the 446 covered 117,760 addresses, and those among the 360 covered 94,720” | “In the 14 days to 08:00 UTC on 01/07/2025, the day of the US designation of Aeza Group LLC” | “397 IPv4 blocks, covering 117,760 addresses, and 49 IPv6 blocks” | “316 IPv4 blocks, covering 94,720 addresses, and 44 IPv6 blocks” | “446 blocks in the two weeks up to 01/07/2025, the day the US designated Aeza Group LLC” | “starttime=2025-06-17T08:00:00&endtime=2025-07-01T08:00:00” | “The network announced 446 blocks of addresses in the two weeks up to that day, and still 360”
+       The counts of blocks, addresses and IPv6 blocks in the two windows are computed by ripestat_netcrafters.py, items 5 and 6.
+
+=== 19. Removals from the lists and stated reasons (Table 11.1; Annex D.11, GAP-05; section 8.3)
+  441. Delisting events (events sheet, event_type): E-025, E-070, E-071, E-090, E-091, E-141, E-144, E-145
+  442. Delisting events whose summary records no stated reason: E-025, E-091, E-141, E-144, E-145
+       report: “OFAC’s of 13/12/2019, of three companies of the Evil Corp group (E-025)” | “the Council of the EU’s of 12/09/2024, of two individuals” | “(E-091)” | “OFAC’s of 30/12/2025, of three individuals of the Intellexa Consortium (E-141)” | “OFAC’s of 13/03/2026, of four of the five Finnish Optima Freight companies” | “(E-144 and E-145)” | “GAP-05, the grounds of OFAC’s and the Council of the EU’s removals without a stated reason”
+  443. Their dates and acting bodies (columns date and government): E-025 13/12/2019 OFAC, E-091 12/09/2024 Council of the EU, E-141 30/12/2025 OFAC, E-144 13/03/2026 OFAC, E-145 13/03/2026 OFAC
+       report: “OFAC’s actions of 13/12/2019 (E-025), 30/12/2025 (E-141) and 13/03/2026 (E-144, E-145)” | “the Council of the EU’s act of 12/09/2024”
+  444. E-090 states a reason; E-070 and E-071 state no reason beyond the Russia-regime continuation: yes, yes
+
+=== 20. Identifier columns (Annex C, Table C.1)
+  445. Table C.1, name_as_listed: companies with a value: 136
+  446. Table C.1, aliases: companies with a value: 95
+  447. Table C.1, registration_number: companies with a value: 103
+  448. Table C.1, country_of_registration: companies with a value: 128
+  449. Table C.1, address_as_listed: companies with a value: 135
+  450. Table C.1, contact_details: companies with a value: 41
+  451. Table C.1, opensanctions_link: companies with a value: 22
+  452. Table C.1, date_established; date_established_as_printed: 86; 92
+  453. Table C.1, official_notice_link; other_sources: 136; 80
+  454. Companies with a defanged domain in contact_details ("[.]"): 40
+       report: “40 companies have a domain”
+       values: name_as_listed 136; aliases 95; registration_number 103; country_of_registration 128; address_as_listed 135; contact_details 41; date_established, date_established_as_printed 86; 92; official_notice_link, other_sources 136; 80; opensanctions_link 22
+
+=== 21. US cyber-programme entity entries outside the census (Annex D.7, Table D.5)
+  455. Table D.5: rows: 19
+       report: “None of the nineteen gives a street address” | “Nineteen US cyber-programme entity entries meet none of the three tests”
+  456. Table D.5: entries are those of the outside sheet: C-011, C-012, C-025, C-058, C-065, C-099, C-101, X-01, X-02, X-03, X-04, X-05, X-06, X-07, X-08, X-09, X-10, X-11, X-12
+  457. Outside sheet: entries giving a registration number (column registration_number): none
+       report: “a legal form or a registration number, and none is counted as a company”
+  458. Table D.5, column "Type it would take": rows that differ from the types used in section 3: none
+  459. C-049 and C-050: type of the companies Secondeye Solution would be typed with: influence, influence
+  460. Table D.5, C-011: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  461. Table D.5, C-011: location lines (outside sheet, column address_as_listed): Location lines: Russia; Herzliya, Israel
+  462. Table D.5, C-011: kinds of contact detail named, against contact_details (none): yes
+  463. Table D.5, C-011: establishment (outside sheet, column date_established_as_printed): none
+  464. Table D.5, C-012: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  465. Table D.5, C-012: location lines (outside sheet, column address_as_listed): Location lines: Russia; Amsterdam, Netherlands; Prague, Czech Republic; Tel Aviv, Israel
+  466. Table D.5, C-012: kinds of contact detail named, against contact_details (none): yes
+  467. Table D.5, C-012: establishment (outside sheet, column date_established_as_printed): none
+  468. Table D.5, C-025: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  469. Table D.5, C-025: location lines (outside sheet, column address_as_listed): Location lines: Moscow, Russia; Moldova
+  470. Table D.5, C-025: kinds of contact detail named, against contact_details (none): yes
+  471. Table D.5, C-025: establishment (outside sheet, column date_established_as_printed): none
+  472. Table D.5, C-058: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  473. Table D.5, C-058: location lines (outside sheet, column address_as_listed): Location lines: Estonia; Latvia; Saint Vincent and the Grenadines
+  474. Table D.5, C-058: kinds of contact detail named, against contact_details (web 1): yes
+  475. Table D.5, C-058: establishment (outside sheet, column date_established_as_printed): 2018
+  476. Table D.5, C-065: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  477. Table D.5, C-065: location lines (outside sheet, column address_as_listed): Location lines: Russia; Commonwealth of Independent States
+  478. Table D.5, C-065: kinds of contact detail named, against contact_details (web 2): yes
+  479. Table D.5, C-065: establishment (outside sheet, column date_established_as_printed): 2015
+  480. Table D.5, C-099: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  481. Table D.5, C-099: location lines (outside sheet, column address_as_listed): Location line: Russia
+  482. Table D.5, C-099: kinds of contact detail named, against contact_details (web 1): yes
+  483. Table D.5, C-099: establishment (outside sheet, column date_established_as_printed): 07/12/2023
+  484. Table D.5, C-101: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  485. Table D.5, C-101: location lines (outside sheet, column address_as_listed): Location line: Russia
+  486. Table D.5, C-101: kinds of contact detail named, against contact_details (web 1): yes
+  487. Table D.5, C-101: establishment (outside sheet, column date_established_as_printed): 2020
+  488. Table D.5, X-01: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  489. Table D.5, X-01: location lines (outside sheet, column address_as_listed): Location lines: St. Petersburg, Russia; Moscow, Russia
+  490. Table D.5, X-01: kinds of contact detail named, against contact_details (web 1): yes
+  491. Table D.5, X-01: establishment (outside sheet, column date_established_as_printed): none
+  492. Table D.5, X-02: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  493. Table D.5, X-02: location lines (outside sheet, column address_as_listed): Location line: Russia
+  494. Table D.5, X-02: kinds of contact detail named, against contact_details (e-mail 1): yes
+  495. Table D.5, X-02: establishment (outside sheet, column date_established_as_printed): none
+  496. Table D.5, X-03: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  497. Table D.5, X-03: location lines (outside sheet, column address_as_listed): Location line: Karachi, Pakistan
+  498. Table D.5, X-03: kinds of contact detail named, against contact_details (telephone 2): yes
+  499. Table D.5, X-03: establishment (outside sheet, column date_established_as_printed): none
+  500. Table D.5, X-04: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  501. Table D.5, X-04: location lines (outside sheet, column address_as_listed): Location line: Russia
+  502. Table D.5, X-04: kinds of contact detail named, against contact_details (web 1, e-mail 1): yes
+  503. Table D.5, X-04: establishment (outside sheet, column date_established_as_printed): none
+  504. Table D.5, X-05: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  505. Table D.5, X-05: location lines (outside sheet, column address_as_listed): Location line: Karachi, Pakistan
+  506. Table D.5, X-05: kinds of contact detail named, against contact_details (web 6, e-mail 6): yes
+  507. Table D.5, X-05: establishment (outside sheet, column date_established_as_printed): none
+  508. Table D.5, X-06: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  509. Table D.5, X-06: location lines (outside sheet, column address_as_listed): Location line: Russia
+  510. Table D.5, X-06: kinds of contact detail named, against contact_details (web 5): yes
+  511. Table D.5, X-06: establishment (outside sheet, column date_established_as_printed): none
+  512. Table D.5, X-07: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  513. Table D.5, X-07: location lines (outside sheet, column address_as_listed): Location line: Karachi, Pakistan
+  514. Table D.5, X-07: kinds of contact detail named, against contact_details (web 1, e-mail 1): yes
+  515. Table D.5, X-07: establishment (outside sheet, column date_established_as_printed): none
+  516. Table D.5, X-08: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  517. Table D.5, X-08: no location line (outside sheet, column address_as_listed empty): no
+  518. Table D.5, X-08: kinds of contact detail named, against contact_details (web 3, e-mail 2): yes
+  519. Table D.5, X-08: establishment (outside sheet, column date_established_as_printed): 2017
+  520. Table D.5, X-09: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  521. Table D.5, X-09: no location line (outside sheet, column address_as_listed empty): no
+  522. Table D.5, X-09: kinds of contact detail named, against contact_details (web 1): yes
+  523. Table D.5, X-09: establishment (outside sheet, column date_established_as_printed): 2019
+  524. Table D.5, X-10: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  525. Table D.5, X-10: location lines (outside sheet, column address_as_listed): Location line: Russia
+  526. Table D.5, X-10: kinds of contact detail named, against contact_details (web 4): yes
+  527. Table D.5, X-10: establishment (outside sheet, column date_established_as_printed): 01/03/2018
+  528. Table D.5, X-11: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  529. Table D.5, X-11: no location line (outside sheet, column address_as_listed empty): no
+  530. Table D.5, X-11: kinds of contact detail named, against contact_details (web 2, e-mail 2): yes
+  531. Table D.5, X-11: establishment (outside sheet, column date_established_as_printed): 29/09/2022
+  532. Table D.5, X-12: frame row names the entry (frame sheet, column notes); its date is the entry’s date_first_designated: yes, yes
+  533. Table D.5, X-12: location lines (outside sheet, column address_as_listed): Location line: Dnipro, Ukraine
+  534. Table D.5, X-12: kinds of contact detail named, against contact_details (web 5, e-mail 1): yes
+  535. Table D.5, X-12: establishment (outside sheet, column date_established_as_printed): October 2014
+  536. Table D.5: Tornado Cash (X-09) designated again on 08/11/2022 (F-34) and deleted on 21/03/2025 (F-64); date_delisted: 08/11/2022, 21/03/2025, 21/03/2025
+       report: “again 08/11/2022 (F-34); deleted 21/03/2025 (F-64)”
+  537. Table D.5: Chatex (C-058) entry amended on 11/01/2024 (F-44): 11/01/2024, yes
+       report: “entry amended 11/01/2024 (F-44)”
+  538. Outside-sheet entries removed from the SDN List (column date_delisted): Tornado Cash alone: X-09
+       report: “For Tornado Cash the column shows the entry that OFAC deleted on 21/03/2025”
+  539. Outside sheet, X-01 to X-12: day of access (column date_accessed): 03/11/2026
+       report: “03/11/2026: Treasury releases sm577” | “except that of Tornado Cash (X-09), which OFAC deleted on 21/03/2025”
+  540. Table D.5: Treasury releases cited for each entry are in the outside sheet’s rows (columns summary, official_notice_link, other_sources): none
+       Not checked by the script: the digital currency addresses that Table D.5 names (the dataset does not record them;
+       they are in the OFAC entries cited) and the organisation types of SouthFront (X-06), Exved (C-099), InDeFi Bank (C-101)
+       and First VPN Service (X-12), which the outside sheet does not record.
+       Nor is the day on which Table D.5 gives OFAC’s entries for Hydra Market, Exved and InDeFi Bank as read (03/11/2026):
+       the rows of C-065, C-099 and C-101 give an earlier date_accessed.
+
+=== 22. The 19 registered companies, state-linked and scam-compound companies, and Hydra Market’s group (sections 2.1, 3.2, 8.0 and 10.4; Table D.4); Table 6.1 counted by event (section 6.4; Annex C.5; Table D.3); typing through owners (Annex D.2)
+  541. The 19 companies in the EU, EEA, UK and Serbian company registers (companies sheet, register_searched Y): 19
+       report: “For the 19 companies registered or holding a registered branch in the EU, EEA, UK and Serbian company registers, the report therefore compares their list entries with what those registers record”
+  542. Of the 19: designated by the US at any time (column designating_governments): 18
+       report: “The US has designated 18 of the 19 companies”
+  543. Of the 19: removed by OFAC from the SDN List on 13/03/2026 (column date_delisted); number; all among the 18 the US designated: C-037, C-038, C-043, C-063, 4, yes
+       report: “On 13/03/2026 OFAC removed four Finnish companies from the SDN List”
+  544. Intellexa S.A. (C-074): days from the Greek register’s first suspension, 14/10/2023 (Table 8.1), to its first designation (column date_first_designated): 143, 05/03/2024
+       report: “on 14/10/2023, 143 days before the US designation of 05/03/2024”
+  545. State-linked companies of Table A.1 with register_searched N (companies sheet): 25, 25
+  546. Companies tied to scam compounds: number; designated by the UK; by the EU or Australia (column designating_governments): 32, C-068, C-069, C-070, none
+       report: “Of the 32 companies tied to scam compounds (Chapter 7), the UK designated three” | “The EU and Australia designate none, and the other 29 are among the 102”
+  547. Companies tied to scam compounds designated by the US alone (column designating_governments "US"): 29
+       report: “the other 29 are among the 102”
+  548. The UK’s first cyber designations of census companies on 31/12/2020: two companies (E-033, E-034), Chosun Expo among them: C-016, C-036
+  549. Hydra Market (C-065): events naming it (events sheet, column summary), their date, the census companies they name and their group; the group section 3 gives it (OUT_GROUP): E-059, 05/04/2022, C-064, Garantex, Garantex, Garantex
+       report: “Hydra Market would take the group of the one action of the events sheet that names it” | “the US action of 05/04/2022 that also designated Garantex Europe OÜ, whose group is Garantex (E-059; Annex A)”
+  550. Table 6.1: items and events inconsistent with each account (H1 to H5), counted as Annex C.5 groups them: 0, 0, 4, 5, 9, 7, 3, 4, 1, 2
+       report: “It is inconsistent with nine items” | “H4 is inconsistent with three items, V2b, V3a and V9, and H5 with V2b alone” | “H1 is inconsistent with none” | “H3 is inconsistent with seven events, H2 with five, H4 with four and H5 with two” | “the independent provider (H3) is inconsistent with seven events, not nine items” | “the customer of Aeza (H2) is inconsistent with five events, not four items. The independent acquirer (H4) is inconsistent with four events, not three items, and the independent holder with Aeza as customer (H5) with two, not one” | “The holder for Aeza (H1) is inconsistent with none”
+  551. Table D.3, Assumption 4: the items inconsistent with H3 in Table 6.1 are the five it would lose (V1, V2a, V2b, V6, V4b) and the four it would keep (V3a, V3b, V9, V10): V1, V10, V2a, V2b, V3a, V3b, V4b, V6, V9
+       report: “the changes that brought address objects under NetCrafters OÜ’s organisation on 24/04/2026 (V1 of Table 6.1) and on 26/05/2026 (V2a)” | “With them would go the entries of maintainers named for Aeza in the mnt-ref of NetCrafters OÜ’s organisation object (V2b, V6)” | “Section 6.4 would lose a further ground against H3 (V4b)” | “H3 would remain inconsistent with the items that record routing (V3a, V3b), name servers (V9) and Aeza’s geolocation feed (V10)”
+  552. Annex D.2: companies typed through the company that owns or controls them (seven), or through the company of the individual who controls them (four), take that company’s type (Table A.1): 7, 4, C-095, yes, C-096, yes, C-088, yes, C-097, yes, C-098, yes, C-108, yes, C-111, yes, C-037, yes, C-038, yes, C-043, yes, C-118, yes
+       report: “Eleven further companies” | “Seven take the type of that party, a company of the census” | “Four, owned or controlled by an individual” | “(C-095, C-096) are owned by Aeza Group LLC” | “XHOST Internet Solutions LP (C-088) is owned or controlled by Zservers” | “A7 Agent and A71 (C-097, C-098) are owned by A7 LLC” | “(C-108, C-111) are owned by Media Land, LLC” | “take the type of Optima Freight Oy (C-042)” | “takes the type of Matrix LLC (Operation Zero) (C-117)”
+  553. Annex D.2: the owning company in the summaries of the seven (C-093, C-091, C-112 by id; Zservers by name); P-079 and P-205 in the summaries of the four and of the companies whose type they take (companies sheet): yes, yes, yes, yes
+       report: “Treasury calls ACEX Oy, GCH Finland Oy and Unicum Trade Oy (C-037, C-038, C-043) freight forwarding companies owned or controlled by P-079” | “Treasury names P-079 as Optima Freight Oy’s owner and managing director” | “Special Technology Services LLC FZ (C-118), which Treasury calls a technology company controlled by P-205”
+
+All assertions passed.
+Checks: 553.

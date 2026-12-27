@@ -1,0 +1,94 @@
+section,item,description
+about,title,"Cyber-sanctioned companies: a census across the US, UK, EU and Australian programmes. Version 1.0."
+about,citation,"Belinda Álvarez (2026), Cyber-sanctioned companies: a census across the US, UK, EU and Australian programmes, version 1.0. Cite the version used."
+about,what this is,"Every company designated under the four cyber-sanctions programmes up to 04/10/2026, with the government actions concerning them or their groups, most of the individuals those actions act on or name in connection with them, by code only, and the companies' links to other legal persons and entities. The outside sheet holds the nineteen US cyber entity entries that meet none of the tests of ""which entities count as companies""."
+about,programmes,"US: Executive Order 13694, as amended (OFAC tags CYBER2 to CYBER4); UK: The Cyber (Sanctions) (EU Exit) Regulations 2020; EU: Council Regulation (EU) 2019/796; Australia: the autonomous sanctions framework for significant cyber incidents. A company's designations under other programmes are recorded too."
+about,which entities count as companies,"A legal person whose entry, by any of the four governments and under any regime, gives a street address, a legal form or a registration number; state bodies, military units, armed groups, sole proprietorships and groups with no corporate form are left out. Nineteen US cyber entity entries meet none of the three tests and are not companies of the census; no count of companies includes them. The frame sheet's notes record all nineteen (F-06, F-09, F-12, F-22, F-24, F-27, F-28, F-29, F-36, F-41, F-68, F-77). All nineteen have a row on the outside sheet: C-011, C-012, C-025, C-058, C-065, C-099, C-101 and X-01 to X-12."
+about,sources,"OpenSanctions supplies the programme codes (programmes, programme and list columns), its pages (opensanctions_link and every other link to opensanctions.org) and the figures in countries_breakdown, under its own licence (LICENSE.md). Only what a register gives free of charge and without a log-in or electronic identification is used; pages closed to such a reader are cited only to show that access is closed."
+about,cut-off,"Actions up to 04/10/2026; listing status follows S-02, S-04, S-06 and S-08, except the EU status of C-112, C-113 and C-143, which rests on Council Implementing Regulation (EU) 2026/1714."
+about,individuals,"Individuals appear only as codes, under the rules in the README, and can be identified from the public documents cited. An individual has a row when an action acts on or names the individual in connection with a company of the census or its group. Twelve individuals counted in people_named_count have no row: two at E-002, two at E-043, three at E-086, three at E-131, one at E-157 and one at E-159."
+about,links,"A link is recorded where a government document states a relationship between a company of the census and another legal person or entity, or ties them through an individual; where a company register, up to two steps from the company, records the other as its owner, controller, officer or subsidiary, or one individual in officer, owner or representative roles at both; or where the RIPE Database ties them. A shared address alone, or an individual with roles in more than 25 legal persons, gives no link. Ties between a company of the census and an entity of the outside sheet are not links: they are recorded in summaries and identification cells and, where they run through individuals, on the persons sheet."
+about,conventions,"Date columns are yyyy-mm-dd in the CSV files and date cells, displayed dd/mm/yyyy, in the workbook; date_established_as_printed is text, and dates in text are dd/mm/yyyy except in quotations. Actor-controlled domains, URLs and e-mail addresses, the three further domains read in the RIPE Database and in domain registration records, and all IP addresses, are defanged (hxxp, hxxps, [.], and [:] for an IPv6 block's first colon), except company names written with their legal form (ML.Cloud, LLC), blocks inside RIPE Database URLs, a register search term (C-113) and a domain inside its registrar's registration-data (RDAP) address (I-335). An empty cell means the value is not known or does not apply."
+about,abbreviations,"OFAC, the US Treasury's Office of Foreign Assets Control; SDN List, OFAC's Specially Designated Nationals and Blocked Persons List; E.O., a US Executive Order; CAATSA, Countering America's Adversaries Through Sanctions Act; CFR or C.F.R., and U.S.C. or USC, the US Code of Federal Regulations and United States Code; FR Doc., Federal Register document number; OFSI, HM Treasury's Office of Financial Sanctions Implementation; FCDO, the UK's Foreign, Commonwealth and Development Office; S.I., Statutory Instrument; CFSP, the EU's Common Foreign and Security Policy; DFAT, Australia's Department of Foreign Affairs and Trade; EEA, the European Economic Area; MPS and MSS, China's Ministries of Public Security and of State Security; INN and OGRN, a Russian company's taxpayer and state registration numbers; TIN, taxpayer identification number; GEMI, Greece's General Commercial Register, whose announcements are numbered KAK; IRA, Internet Research Agency; UWI, United World International; SES, Secondeye Solution; BPH, bulletproof hosting; RaaS, ransomware as a service. Tags such as [CYBER2] are OFAC's programme tags, UKR and LBY EU programme labels, and references such as CYB0064 or EU.5702.87 each list's own entry identifiers."
+about,licence,"CC BY 4.0, except the OpenSanctions material (CC BY-NC 4.0) and quotations of government documents; LICENSE.md gives the terms and the attributions."
+companies,company_id,"C-001 to C-143, in order of first designation, then by name; C-011, C-012, C-025, C-058, C-065, C-099 and C-101, which are ids of the outside sheet, are not used here."
+companies,name_as_listed,"The name as a designating government's entry gives it, usually OFAC's form; other forms are in aliases."
+companies,aliases,"Other names in the governments' entries, non-Latin forms included, separated by semicolons; forms found only in press releases, and the EU's translations, are left out."
+companies,country_of_registration,"ISO two-letter code of the country of registration, as a register, a registration or tax number, a legal form or a government document shows it; an address alone does not set it."
+companies,registration_number,"The number a government gives under a registration label, or the register's own number; a number in the form of an identity-card number is left out (C-049)."
+companies,address_as_listed,The address in the entry that gives name_as_listed.
+companies,contact_details,"Website, e-mail and telephone from a government's entry."
+companies,programmes,"OpenSanctions' codes for every programme under which the company has been designated (the cyber programmes are US-CYB, GB-CYB, AU-CYB and EU-CYB), including those it was later removed from: US-CYB for C-028 to C-030, C-037, C-038, C-043 and C-063, GB-CYB for C-062."
+companies,designating_governments,"The governments that have designated the company: US, UK, AU (Australia), EU."
+companies,date_first_designated,"The earliest designation by any of the four governments, under any programme."
+companies,date_delisted,The day a government removed the company from its list altogether; an empty cell does not confirm that it is still listed.
+companies,date_established,"The day of establishment or registration, where an entry or a register gives a day; empty for C-048, whose EU entry prints ""2/6/2003"" without saying which figure is the day, and for X-06, whose EU entry gives a date of registration of 18/08/2023 and says that it was previously registered as southfront[.]org from 30/04/2015."
+companies,date_established_as_printed,"The establishment date exactly as the source writes it, year-only values included."
+companies,register_searched,"Y: registered, or holding a registered branch, in an EU, EEA, UK or Serbian register, which was read; N: registered elsewhere or nowhere known."
+companies,summary,"What the government documents say the company is or did, who designated it and when, and its main tie to another company; for register_searched Y, what the register records."
+companies,identification,"Where a document gives the company in another form and the match is not evident, what the match rests on."
+companies,official_notice_link,"The documents of the designation and any removal, in the order US, UK, Australia, EU."
+companies,opensanctions_link,"OpenSanctions' page for the company, for reference."
+companies,other_sources,"Other pages cited, separated by semicolons, including register searches that found nothing and closed pages."
+companies,date_accessed,A day on which the row's sources were accessed; some pages were accessed on other days.
+outside,about,"The nineteen US cyber entity entries that meet none of the tests of ""which entities count as companies"" (about section). They are not companies of the census, and no count of companies includes them. Their columns are those of the companies sheet, with entity_id in place of company_id, and their summaries give what the government documents say each is or did."
+outside,entity_id,"C-011, C-012, C-025, C-058, C-065, C-099 and C-101, in the sequence of the companies sheet's ids; X-01 to X-12 for the other entries, in order of first designation, then by name."
+events,event_id,"E-001 to E-160, in date order; E-060 is not used."
+events,date,"For sanctions, the day OFAC makes the action public, the UK Sanctions List's designation date or the notice's date, the date of the Council act, or the day Australia's instrument was registered. For law-enforcement actions, the date the release gives or its own date, so usually that of unsealing or announcement rather than filing; E-113 carries the day the seizure warrant was authorised."
+events,government,The body that took the action.
+events,event_type,"designation, delisting, indictment, complaint (a criminal complaint filed in court) or seizure (of property, accounts or domains, or a court-authorised operation against a botnet)."
+events,group,"The group of related companies the action concerns. A group that holds companies of the census may take the name of an entity of the outside sheet, as do Evil Corp, the Chatex network and the Digital Security group (ERPScan, Embedi). An action concerning several groups has one row for each, except E-004, E-012, E-031, E-035 and E-133."
+events,companies_named,"The group's companies that the action designates or removes, or that a law-enforcement document names as a defendant, a defendant's company, or owner or user of what was seized, in the document's own form. Entities of the outside sheet that an action designates are named in its summary or, where the action has a row for each of several groups, in that of its first row."
+events,people_named_count,"The number of individuals the action acts on in connection with the group; individuals only mentioned, or designated for unrelated reasons, are not counted."
+events,legal_authority,The instrument and the provisions the action rests on.
+events,summary,What the action did and what the government says the group's companies and individuals did.
+events,link,The documents issued for the action; a release that reports another kind of action is in link only on the row of the action it was issued for.
+events,other_sources,"Other pages cited, separated by semicolons."
+events,date_accessed,A day on which the row's sources were accessed; some pages were accessed on other days.
+persons,person_code,"P-001 to P-222, in order of first event; P-116 is not used."
+persons,role_description,"The individual's role as the documents state it, in no more than 600 characters."
+persons,linked_companies,"The companies the individual is tied to by a role, ownership or stated relationship, with their company_id, and in the same form the entities of the outside sheet, with their entity_id."
+persons,jurisdictions,"ISO codes of the nationality, citizenship, residence or base that a government's own text states, never taken from a listing entry's identity fields."
+persons,first_event,"The earliest event whose own documents act on or name the individual, leaving aside passages that report another event; between events of the same day, the one for the action or group in connection with which a shared document names the individual, or else the lower event_id. Exceptions: P-060 and P-061 have E-022, and P-162 has E-107."
+persons,identification,"Where documents give the individual in differing forms, what the match rests on, without the identity values."
+persons,sources,"The documents cited, each with the place in it."
+persons,other_sources,"Further pages cited, separated by semicolons."
+persons,date_accessed,A day on which some of the row's sources were accessed.
+links,link_id,"L-01 to L-81, grouped by company in company_id order, then by name, ignoring case; L-09, L-17, L-18, L-21 and L-59 are not used."
+links,name,"The name of the legal person or entity as its entry, the document or its register gives it."
+links,country,"ISO code of the country that the document, the entry or the register gives."
+links,registration_number,"A number under a registration label, or the register's own number."
+links,linked_company,"The company it is linked to, with its company_id."
+links,link_type,"named_in_notice: a government document or a register states the relationship, or a government document ties the two through an individual (at L-46, a register ties them through L-37); shared_director: a register records the same individual in a role at both; RIPE: the RIPE Database ties them."
+links,evidence,"The relationship and the document or register that states it, with the place in it."
+links,identification,"Where the match is not evident from the names, what it rests on."
+links,source_link,"Every page cited for the link, with related register search pages."
+links,date_accessed,A day on which the row's sources were accessed; some pages were accessed on other days.
+frame,frame_id,"F-01 to F-78, in date order."
+frame,date,The date of the US action.
+frame,government,"US Treasury / OFAC; the President signed the executive orders of F-01, F-02, F-22 and F-60."
+frame,programme,"US-CYB, OpenSanctions' code for the US cyber programme."
+frame,title_as_printed,The title in OFAC's index of Sanctions List Updates.
+frame,link,OFAC's page for the action and the Treasury releases it links.
+frame,entities_added_cyber,New entity entries added under a cyber tag.
+frame,individuals_added_cyber,New individual entries added under a cyber tag.
+frame,companies,"The companies of the census that the action designates, tags, removes or reprints under a cyber tag; entities of the outside sheet are named in the notes."
+frame,events,"Events the action produced, and related law-enforcement actions."
+frame,coverage,"in dataset: a company row or an event comes from the action; no designation: none does, and its cyber part is an executive order or an amendment of the regulations; amendment only: none does, it adds and removes no entry under a cyber tag, and it reprints a cyber-tagged entry; no company designated: any other action."
+frame,notes,"What the action did under a cyber tag and, where nothing in the dataset comes from it, why."
+frame,other_sources,"Further pages cited, separated by semicolons."
+frame,date_accessed,The day the action's pages were accessed.
+lists,row_id,Row number.
+lists,list,"Rows 1 to 4: a cyber programme, with OpenSanctions' code; rows 5 to 8: a government's own list."
+lists,url,OpenSanctions' programme page (rows 1 to 4) or the government's list (rows 5 to 8).
+lists,date_accessed,The day the figures in countries_breakdown were read (rows 1 to 4).
+lists,companies_total,Entity entries on the programme; the notes say whose figure it is and of what date.
+lists,people_total,"Individual entries on the programme, as for companies_total."
+lists,countries_breakdown,"OpenSanctions' figures by country for the programme's companies, with the page and its date."
+lists,notes,How the programme's entities compare with the dataset's companies (rows 1 to 4); the source and licence of the Australian material (row 8).
+lists,other_sources,"Further pages cited, separated by semicolons."
+sources,source_id,S-01 to S-08.
+sources,document,The list.
+sources,publisher,The government body that publishes it.
+sources,version,What identifies the version cited.
+sources,link,Where the list is published.

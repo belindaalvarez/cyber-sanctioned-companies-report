@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Cite the report as below, or the dataset as dataset/README.md sets out. Cite the version used."
+title: "Cyber-sanctioned companies: a census across the US, UK, EU and Australian programmes"
+type: dataset
+version: "1.0"
+date-released: "2026-12-27"
+repository: "https://github.com/belindaalvarez/cyber-sanctioned-companies-report"
+authors:
+  - family-names: "Álvarez"
+    given-names: "Belinda"
+    affiliation: "Independent researcher"
+license: CC-BY-4.0
+keywords:
+  - cyber sanctions
+  - threat intelligence
+  - hosting providers
+  - crypto exchanges
+  - company registers
+  - RIPE Database
+preferred-citation:
+  type: report
+  title: "Cyber-sanctioned companies: The 136 companies designated under US, UK, EU and Australian cyber-sanctions programmes, 2016–2026"
+  authors:
+    - family-names: "Álvarez"
+      given-names: "Belinda"
+      affiliation: "Independent researcher"
+  number: "ENB-INV-2026-001"
+  version: "1.0"
+  year: 2026
+  month: 12
+  date-released: "2026-12-27"
+  url: "https://github.com/belindaalvarez/cyber-sanctioned-companies-report"

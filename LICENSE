@@ -1,0 +1,33 @@
+Licences of this repository
+
+This repository contains three separately licensed works.
+
+1. The report and its written documentation:
+   ENB-INV-2026-001-v1.0.pdf
+   ENB-INV-2026-001-Executive-Brief-v1.0.pdf
+   README.md, CHANGELOG.md, CITATION.cff and the files in archive/
+   Creative Commons Attribution 4.0 International (CC BY 4.0).
+   See LICENSE-REPORT.
+
+2. The dataset:
+   the files in dataset/, including its README.md
+   Creative Commons Attribution 4.0 International (CC BY 4.0), except the
+   material from OpenSanctions, which stays under Creative Commons
+   Attribution-NonCommercial 4.0 International (CC BY-NC 4.0), and
+   quotations of government documents.
+   See dataset/LICENSE.md.
+
+3. The scripts:
+   the .py files in scripts/
+   MIT License. See LICENSE-CODE.
+   The other files in scripts/ (check-figures-output.txt,
+   ripestat-netcrafters-output.txt and annex-a-types-and-groups.csv)
+   are licensed as the report is.
+
+The licences cover the work of Belinda Álvarez. They do not relicense
+third-party material that the report or the dataset cites, quotes or
+refers to, including: sanctions list entries, notices, press releases and
+legal acts; court and law-enforcement documents; company-register
+records; RIPE Database and RIPEstat records; data of OpenSanctions;
+MITRE ATT&CK; vendor and research publications; and Internet Archive
+copies. Each such item stays under its own terms.
